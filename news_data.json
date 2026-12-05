@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-04 18:10:06",
-  "total_count": 51041,
+  "last_update": "2026-12-05 00:59:54",
+  "total_count": 51138,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -679274,6 +679274,111 @@
       }
     },
     {
+      "id": "ac3579742bd14ac1b20ab98bd1082199",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "title_fa": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "title_en": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+      "summary_fa": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+      "summary_en": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "NY Times",
+      "published_at": "Sat, 05 Dec 2026 00:49:20 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "43c25b9f22a70e58aa14a5c2383ac468",
+      "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "title_fa": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "title_en": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "summary_fa": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "summary_en": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Sat, 05 Dec 2026 00:41:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-97498503",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "be1bdedfb8d725a6c9d2699bf31959fe",
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "title_fa": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "title_en": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "summary_fa": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "summary_en": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "source": "NY Times",
+      "published_at": "Sat, 05 Dec 2026 00:28:50 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a488dde5d33061adf959299c319b5fb7",
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "title_fa": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "title_en": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "summary": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
+      "summary_fa": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
+      "summary_en": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
+      "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sat, 05 Dec 2026 00:15:11 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F97d3cf0a-f13f-4e6e-9b29-542690f3bf72.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "e5f3ce541e1b0becfa5dae40c385b920",
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "title_fa": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "title_en": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "summary_fa": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "summary_en": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
       "id": "0eebcb8c40b4ef23f882378b043bef73",
       "title": "Why pastors may not be seen - or heard - preaching on Ghana's buses for much longer",
       "title_fa": "Why pastors may not be seen - or heard - preaching on Ghana's buses for much longer",
@@ -973566,6 +973671,1497 @@
       }
     },
     {
+      "id": "dcb5a5231552f2344b7c53105904fcba",
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "title_fa": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "title_en": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "summary_fa": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "summary_en": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 23:55:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-88911176",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "10eee9710c4191cf07d8b17ecc8ab3e8",
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "title_fa": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "title_en": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "summary_fa": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "summary_en": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 23:47:16 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "f4c6ae97deaf848cc496316637e2309f",
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "title_fa": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "title_en": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "summary_fa": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "summary_en": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 23:45:38 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "565b04bd3ceee48f41aaeb82cf8df53c",
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "title_fa": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "title_en": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+      "summary_fa": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+      "summary_en": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 23:38:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-54949922",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3e127689cb0aeeee3fc7c92bbe5a1689",
+      "title": "Europe Tonight: Five die in fire ignited by blast at Russian nuclear facility, what do we know?",
+      "title_fa": "Europe Tonight: Five die in fire ignited by blast at Russian nuclear facility, what do we know?",
+      "title_en": "Europe Tonight: Five die in fire ignited by blast at Russian nuclear facility, what do we know?",
+      "summary": "Euronews' new daily evening show was joined by Jean Marie Collin, a Nuclear expert from the International Campaign to Abolish Nuclear Weapons (ICAN) France International, to discuss what we know about this centre and more on Russia's nuclear arsenal.",
+      "summary_fa": "Euronews' new daily evening show was joined by Jean Marie Collin, a Nuclear expert from the International Campaign to Abolish Nuclear Weapons (ICAN) France International, to discuss what we know about this centre and more on Russia's nuclear arsenal.",
+      "summary_en": "Euronews' new daily evening show was joined by Jean Marie Collin, a Nuclear expert from the International Campaign to Abolish Nuclear Weapons (ICAN) France International, to discuss what we know about this centre and more on Russia's nuclear arsenal.",
+      "link": "https://www.euronews.com/2026/12/04/europe-tonight-five-die-in-fire-ignited-by-blast-at-russian-nuclear-facility-what-do-we-kn",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 23:15:38 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "1b13a1b7c113c4967839990fd0c4acd2",
+      "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
+      "title_fa": "U.S. military jet goes down near Iran; pilot is safely rescued",
+      "title_en": "U.S. military jet goes down near Iran; pilot is safely rescued",
+      "summary": "The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side.",
+      "summary_fa": "The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side.",
+      "summary_en": "The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side.",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+      "source": "Washington Post",
+      "published_at": "Fri, 04 Dec 2026 23:12:15 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "d99cb96ff1fdfa6aec39640dfa7ff930",
+      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "title_fa": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "title_en": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "summary_fa": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "summary_en": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 04 Dec 2026 23:08:10 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe0ee99c5-729f-43f4-85a5-6d4c5c2c0c9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6e9c1b10acd37b42d6624859a58877ff",
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "title_fa": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "title_en": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+      "summary_fa": "The company says senior leaders “failed to set an appropriate tone.”",
+      "summary_en": "The company says senior leaders “failed to set an appropriate tone.”",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 23:08:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-02343593",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c0c524d74a2b2656fa62c5bf3d469fad",
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "title_fa": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "title_en": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "summary_fa": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "summary_en": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 23:07:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-90865809",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "78f12e0d3598778b4a53b53737400571",
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "title_fa": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "title_en": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "summary_fa": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "summary_en": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 23:02:12 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "39dec86a6bade12a70e489e21f86745a",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "title_fa": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "title_en": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "summary_fa": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "summary_en": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 22:52:03 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e7f0b8cd4b9d3ce2e92b515a020e924f",
+      "title": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing",
+      "title_fa": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing",
+      "title_en": "Spanish police identify 62 Moroccan spies in Ceuta a day before mass migrant crossing",
+      "summary": "The latest report from the National Centre for Immigration and Borders adds that number up to 235 Moroccan agents or spies who entered Ceuta between 20 June and 9 September.",
+      "summary_fa": "The latest report from the National Centre for Immigration and Borders adds that number up to 235 Moroccan agents or spies who entered Ceuta between 20 June and 9 September.",
+      "summary_en": "The latest report from the National Centre for Immigration and Borders adds that number up to 235 Moroccan agents or spies who entered Ceuta between 20 June and 9 September.",
+      "link": "https://www.euronews.com/2026/12/04/spanish-police-identify-62-moroccan-spies-in-ceuta-a-day-before-mass-migrant-crossing",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 22:51:14 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2702f42d114460073cc466f66222cb77",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "title_fa": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "title_en": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "summary_fa": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "summary_en": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 22:49:55 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4bbc8d4addfec8b27df3d269e702acc2",
+      "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+      "title_fa": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+      "title_en": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+      "summary": "Presidential candidates broadly agreed on the need to prepare France for the economic and social upheaval triggered by AI, but clashed on how to achieve technological sovereignty, as well as Europe's role on the matter.",
+      "summary_fa": "Presidential candidates broadly agreed on the need to prepare France for the economic and social upheaval triggered by AI, but clashed on how to achieve technological sovereignty, as well as Europe's role on the matter.",
+      "summary_en": "Presidential candidates broadly agreed on the need to prepare France for the economic and social upheaval triggered by AI, but clashed on how to achieve technological sovereignty, as well as Europe's role on the matter.",
+      "link": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 22:33:40 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "e741a5b0a6f0da172c4be81ce30b365d",
+      "title": "US Supreme Court refuses to halt execution of military base shooter",
+      "title_fa": "US Supreme Court refuses to halt execution of military base shooter",
+      "title_en": "US Supreme Court refuses to halt execution of military base shooter",
+      "summary": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
+      "summary_fa": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
+      "summary_en": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
+      "link": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 22:30:28 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "0cad3fb736dcdfec7a93c692b5cf11c1",
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "title_fa": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "title_en": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "summary_fa": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "summary_en": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "source": "NY Times",
+      "published_at": "Fri, 04 Dec 2026 22:26:34 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-sentencing/04xp-sentencing-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6792520a053d47bb2e49609d58956e17",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "title_fa": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "summary_fa": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "summary_en": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 04 Dec 2026 22:26:29 GMT",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6682586fe7a2b20d5c34be34e4cf87e7",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "title_fa": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "title_en": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "summary_fa": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "summary_en": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 04 Dec 2026 22:15:00 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-35031093",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "19f4ebe8d1c0c14eddae809e686f3901",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "title_fa": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "title_en": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "summary_fa": "LA used 100+ people and 2 helicopters in search for man.",
+      "summary_en": "LA used 100+ people and 2 helicopters in search for man.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 22:14:15 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3b9447a892b2ca896d99ee7d692a3f27",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "title_fa": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "title_en": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "summary_fa": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "summary_en": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 22:03:36 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "93d37e1fdd830050bac4d8f38ecde986",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "title_fa": "Trump posthumously pardons jazz legend Billie Holiday",
+      "title_en": "Trump posthumously pardons jazz legend Billie Holiday",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "summary_fa": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "summary_en": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 04 Dec 2026 21:55:57 GMT",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ef75c3a09dd9019361482b83d9b6520b",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "title_fa": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "title_en": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "summary_fa": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "summary_en": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 04 Dec 2026 21:53:10 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F69379813-e9ae-456d-9a0b-76ad3c318204.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a6d827a8fb9f9d91c74f6f730ce6749a",
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "title_fa": "Nvidia stock tumbles as new AI concerns spook investors",
+      "title_en": "Nvidia stock tumbles as new AI concerns spook investors",
+      "summary": "Two-year Treasuries rally following weak US payrolls data",
+      "summary_fa": "Two-year Treasuries rally following weak US payrolls data",
+      "summary_en": "Two-year Treasuries rally following weak US payrolls data",
+      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 04 Dec 2026 21:51:25 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7ffe9979-61b5-44c4-8162-fe98b0a62abb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "282e20176ed894793a795288544188d6",
+      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "title_fa": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "title_en": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "summary_fa": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "summary_en": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:50:58 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "bfec8eb30c1306366c2a046091a97056",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "title_fa": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "title_en": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+      "summary_fa": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+      "summary_en": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 21:42:58 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f9ad11ee000af04773df3f0c6381760e",
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "title_fa": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "title_en": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "summary_fa": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "summary_en": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:35:44 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d461b197440e52c2c4fe7288fdc5ff2a",
+      "title": "Daughter of Uzbekistan’s president elected governing party leader",
+      "title_fa": "Daughter of Uzbekistan’s president elected governing party leader",
+      "title_en": "Daughter of Uzbekistan’s president elected governing party leader",
+      "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "summary_fa": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "summary_en": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:33:05 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a470ca1014febb93ae1a984767dcabe1",
+      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "title_fa": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "title_en": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "summary": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+      "summary_fa": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+      "summary_en": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:31:42 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c1681569973e0e9d93b4e8ce8f4550fd",
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "title_fa": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "title_en": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "summary": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "summary_fa": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "summary_en": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:30:18 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "889a620b36599be96ff03972556a0c65",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "title_fa": "Bitcoin faces a race against time to prepare for quantum threat",
+      "title_en": "Bitcoin faces a race against time to prepare for quantum threat",
+      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "summary_fa": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "summary_en": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 21:28:07 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f6ce992ed3e9f2d67818aa0b27c86731",
+      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "title_fa": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "title_en": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+      "summary": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
+      "summary_fa": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
+      "summary_en": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:27:47 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f325a0e9f8ffbc881d307eeeec33cf3d",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "title_fa": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "title_en": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "summary_fa": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "summary_en": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 21:24:04 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "58df1e4599359a3a99c058e34499455e",
+      "title": "Colombia arrests three linked to bombing attacks on media outlets",
+      "title_fa": "Colombia arrests three linked to bombing attacks on media outlets",
+      "title_en": "Colombia arrests three linked to bombing attacks on media outlets",
+      "summary": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+      "summary_fa": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+      "summary_en": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:12:19 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "fc7b5bc973365fd3224d77495ddb982a",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "title_fa": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "title_en": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "summary_fa": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "summary_en": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 21:12:07 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c4874ad3f9620bb6ebb59a8b61a3df4c",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "title_fa": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "title_en": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "summary_fa": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "summary_en": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 21:11:46 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f5fe7fb3bcc4813d336b61dd84452e96",
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "title_fa": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "title_en": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "summary_fa": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "summary_en": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 21:05:59 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "dae7e1d310c7fec0280ec7cee7a0dc76",
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "title_fa": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "title_en": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "summary_fa": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "summary_en": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:05:05 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2a5fd92f10cabbcad131aae85b8f9d8b",
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "title_fa": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "title_en": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "summary": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "summary_fa": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "summary_en": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:04:24 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8a3b3f7a93fc691e845c4e42e008878d",
+      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "title_fa": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "title_en": "Trump joins TSMC groundbreaking for Arizona chip campus",
+      "summary": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "summary_fa": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "summary_en": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "208aebec7d9d5422ba95cfd46136b40d",
+      "title": "As the number of billionaires rises, how are they spending their wealth?",
+      "title_fa": "As the number of billionaires rises, how are they spending their wealth?",
+      "title_en": "As the number of billionaires rises, how are they spending their wealth?",
+      "summary": "A survey of billionaires finds growing interest in stocks and less appetite for art",
+      "summary_fa": "A survey of billionaires finds growing interest in stocks and less appetite for art",
+      "summary_en": "A survey of billionaires finds growing interest in stocks and less appetite for art",
+      "link": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:00:56 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c05a8da74bec56304a2d4467eb2c170d",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "title_fa": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "title_en": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "summary_fa": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "summary_en": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 04 Dec 2026 21:00:52 GMT",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5b0dd4f279dd2ddcf8a51e09e4e1203b",
+      "title": "Marbles, bells and metal drums: How The Gambia votes",
+      "title_fa": "Marbles, bells and metal drums: How The Gambia votes",
+      "title_en": "Marbles, bells and metal drums: How The Gambia votes",
+      "summary": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
+      "summary_fa": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
+      "summary_en": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 21:00:04 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "483893ef1e8f3f1bf09ed93947a85de4",
+      "title": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "title_fa": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "title_en": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "summary": "As his deadline to form a new Israeli government approaches, opposition leader Gadi Eisenkot is still in talks with the ultra-Orthodox United Torah Judaism party.",
+      "summary_fa": "As his deadline to form a new Israeli government approaches, opposition leader Gadi Eisenkot is still in talks with the ultra-Orthodox United Torah Judaism party.",
+      "summary_en": "As his deadline to form a new Israeli government approaches, opposition leader Gadi Eisenkot is still in talks with the ultra-Orthodox United Torah Judaism party.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+      "source": "Washington Post",
+      "published_at": "Fri, 04 Dec 2026 21:00:01 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "49a21a5dd7ef0403f1b35ae507119758",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title_fa": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title_en": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "summary_fa": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "summary_en": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 04 Dec 2026 20:54:46 GMT",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "21ac5a45d8ba322922d3e78da5a93cde",
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "title_fa": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "title_en": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "summary_fa": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "summary_en": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 20:52:36 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2d7a184497e6a9fa5a0957e5dd955626",
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "title_fa": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "title_en": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "summary_fa": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "summary_en": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 20:51:32 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "19445fa4faaaf3da1bd81e765e30839c",
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "title_fa": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "title_en": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+      "summary_fa": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+      "summary_en": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 20:44:17 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "897c7c1f85f0dbf547b29046de770fa0",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "title_fa": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "title_en": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary_fa": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary_en": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 20:37:49 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "51e11c73339a831a2247daae4d2c5d9b",
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "title_fa": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "title_en": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "summary_fa": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "summary_en": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f0caeef80181cbad5775f9b9b1ef8230",
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "title_fa": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "title_en": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "summary": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "summary_fa": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "summary_en": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 20:29:29 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "881426a3f8bcfa37b6812265213455b9",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "title_fa": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "title_en": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "summary": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+      "summary_fa": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+      "summary_en": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 20:25:04 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e4d31477813e716e12d4bf18dddd6d9c",
+      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "title_fa": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "title_en": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "summary": "Intense negotiations to form a coalition government continue.",
+      "summary_fa": "Intense negotiations to form a coalition government continue.",
+      "summary_en": "Intense negotiations to form a coalition government continue.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 20:21:51 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "aa860d3540401ddcdd0271da279a2a06",
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "title_fa": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "title_en": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+      "summary_fa": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+      "summary_en": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 20:19:52 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b79c3cb501434470194f2d8bda018ffd",
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "title_fa": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "title_en": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "summary_fa": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "summary_en": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "source": "NY Times",
+      "published_at": "Fri, 04 Dec 2026 20:17:51 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2ad70255b4f47c2285fb7f2830c50a79",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "title_fa": "Chrome will stop trusting popular HTTPS certificates in March",
+      "title_en": "Chrome will stop trusting popular HTTPS certificates in March",
+      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "summary_fa": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "summary_en": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 20:09:20 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c85b1d09b9609cbae4d0e4327ea95fce",
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "title_fa": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "title_en": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "summary_fa": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "summary_en": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 20:05:19 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "5a85acf434e3d467710564581fee3297",
+      "title": "Trump says it's up to Poland whether to shoot down Russian missiles",
+      "title_fa": "Trump says it's up to Poland whether to shoot down Russian missiles",
+      "title_en": "Trump says it's up to Poland whether to shoot down Russian missiles",
+      "summary": "Donald Trump commented on Poland’s efforts to be allowed to shoot down Russian missiles and drones over Ukraine before they reach Polish airspace. The US president said the decision rests with the states concerned.",
+      "summary_fa": "Donald Trump commented on Poland’s efforts to be allowed to shoot down Russian missiles and drones over Ukraine before they reach Polish airspace. The US president said the decision rests with the states concerned.",
+      "summary_en": "Donald Trump commented on Poland’s efforts to be allowed to shoot down Russian missiles and drones over Ukraine before they reach Polish airspace. The US president said the decision rests with the states concerned.",
+      "link": "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 19:56:44 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "d769405351fa54394e76f09bd2fa216a",
+      "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "title_fa": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "title_en": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+      "summary_fa": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+      "summary_en": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+      "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 19:53:37 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8191ed7e3ab33ee671f8c85fbc2fbe79",
+      "title": "Brazilian president warns Mercosur allies over independent trade deals",
+      "title_fa": "Brazilian president warns Mercosur allies over independent trade deals",
+      "title_en": "Brazilian president warns Mercosur allies over independent trade deals",
+      "summary": "The Brazilian president warned on Friday that Brazil could negotiate trade agreements on its own in response to efforts by Argentina and Uruguay to secure bilateral deals with third countries.",
+      "summary_fa": "The Brazilian president warned on Friday that Brazil could negotiate trade agreements on its own in response to efforts by Argentina and Uruguay to secure bilateral deals with third countries.",
+      "summary_en": "The Brazilian president warned on Friday that Brazil could negotiate trade agreements on its own in response to efforts by Argentina and Uruguay to secure bilateral deals with third countries.",
+      "link": "https://www.euronews.com/2026/12/04/brazilian-president-warns-mercosur-allies-over-independent-trade-deals",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 19:49:26 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "da0c24b18cf49bb9768feded83471bbf",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "title_fa": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "title_en": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_fa": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 19:49:21 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "cfbb0938e6e91f138b04b1eb0ac9ef8d",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "title_fa": "Ars Live: How to make sure AI benefits society",
+      "title_en": "Ars Live: How to make sure AI benefits society",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary_fa": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary_en": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 19:48:39 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ca869b6963ad490414592b8312450e46",
+      "title": "Potential government shutdown could derail holiday travel",
+      "title_fa": "Potential government shutdown could derail holiday travel",
+      "title_en": "Potential government shutdown could derail holiday travel",
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "summary_fa": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "summary_en": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 19:44:58 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8d8202908e5f692fef21eed3cd46d733",
+      "title": "Christine Lagarde elected as head of World Economic Forum",
+      "title_fa": "Christine Lagarde elected as head of World Economic Forum",
+      "title_en": "Christine Lagarde elected as head of World Economic Forum",
+      "summary": "Christine Lagarde, President of the European Central Bank, has been elected to lead the World Economic Forum.",
+      "summary_fa": "Christine Lagarde, President of the European Central Bank, has been elected to lead the World Economic Forum.",
+      "summary_en": "Christine Lagarde, President of the European Central Bank, has been elected to lead the World Economic Forum.",
+      "link": "https://www.euronews.com/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
+      "source": "EuroNews",
+      "published_at": "Fri, 04 Dec 2026 19:39:47 +0100",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "c7f59fd95a046f1ae16645b8110149ad",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "title_fa": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "title_en": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "summary_fa": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "summary_en": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 19:39:23 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4dc6838f9cfd3e2c7f39b1f3313ad6f6",
+      "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "title_fa": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "title_en": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "summary": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
+      "summary_fa": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
+      "summary_en": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 19:34:49 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "9388c54bcab21e46d9808c142ada6aae",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "title_fa": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "title_en": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "summary": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+      "summary_fa": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+      "summary_en": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+      "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 19:28:52 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "58585a70b2fcff3819ac52e03796aa9f",
+      "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "title_fa": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "title_en": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
+      "summary_fa": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
+      "summary_en": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 19:28:06 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 29.2985,
+        "lng": 42.551,
+        "name": "خاورمیانه"
+      }
+    },
+    {
+      "id": "8c2adfd7a76e0c54b95b1f0d853fb5db",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "title_fa": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "title_en": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "summary_fa": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "summary_en": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "source": "CNBC",
+      "published_at": "Fri, 04 Dec 2026 19:08:18 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f71ffeff6ea61d6f9949f4a9d7bc4e5d",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "title_fa": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "title_en": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "summary_fa": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "summary_en": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 04 Dec 2026 19:02:19 GMT",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "bf167907f1834fd4d80c1edcacd61ac8",
+      "title": "US judge says Kennedy Center can close in bump for Trump",
+      "title_fa": "US judge says Kennedy Center can close in bump for Trump",
+      "title_en": "US judge says Kennedy Center can close in bump for Trump",
+      "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+      "summary_fa": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+      "summary_en": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 18:53:21 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5a74b11171b5d496b8dc56a32784e1bd",
+      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "title_fa": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "title_en": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+      "summary_fa": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+      "summary_en": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 04 Dec 2026 18:47:22 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
       "id": "9f4d03509fe031776928047e77345c64",
       "title": "Portuguese artist Vhils to be named Knight of France's Order of Arts and Letters",
       "title_fa": "Portuguese artist Vhils to be named Knight of France's Order of Arts and Letters",
@@ -973584,6 +975180,27 @@
         "lat": 48.8566,
         "lng": 2.3522,
         "name": "فرانسه"
+      }
+    },
+    {
+      "id": "67a1f09b6d0d138c796c373adfd4dd58",
+      "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "title_fa": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "title_en": "John Bolton sentenced to six months in prison for mishandling classified documents",
+      "summary": "Department of Justice had asked US district judge to order former Trump official to serve five-year term",
+      "summary_fa": "Department of Justice had asked US district judge to order former Trump official to serve five-year term",
+      "summary_en": "Department of Justice had asked US district judge to order former Trump official to serve five-year term",
+      "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 04 Dec 2026 18:36:42 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5663b602-4e91-4312-9e64-f76c222217b0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -973626,6 +975243,90 @@
         "lat": 48.8566,
         "lng": 2.3522,
         "name": "فرانسه"
+      }
+    },
+    {
+      "id": "c88325f4099f5b1da5350cb28d748c05",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "title_fa": "The European Space Agency is seeking its own human spaceflight program",
+      "title_en": "The European Space Agency is seeking its own human spaceflight program",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "summary_fa": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "summary_en": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 04 Dec 2026 18:27:06 +0000",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "838f85fc1dd5d19a74d1145f6b477590",
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "title_fa": "Light reveals the invisible flaws in next-generation semiconductors",
+      "title_en": "Light reveals the invisible flaws in next-generation semiconductors",
+      "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "summary_fa": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "summary_en": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 18:20:33 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3722a92d3742eab86924886a18df9354",
+      "title": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
+      "title_fa": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
+      "title_en": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
+      "summary": "The leaflets seemed primed to further escalate tensions between Havana and Washington.",
+      "summary_fa": "The leaflets seemed primed to further escalate tensions between Havana and Washington.",
+      "summary_en": "The leaflets seemed primed to further escalate tensions between Havana and Washington.",
+      "link": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
+      "source": "Washington Post",
+      "published_at": "Fri, 04 Dec 2026 18:17:50 +0000",
+      "date_iso": "2026-12-05",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "326c5f436dcfd97cd3c242f58a893549",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "title_fa": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "title_en": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "summary_fa": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "summary_en": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 18:09:11 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -973978,6 +975679,27 @@
       "date_iso": "2026-12-04",
       "category": "سیاست",
       "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3d60d624f7af95850bae64ca290a448f",
+      "title": "One of the world’s largest insects is making an incredible comeback",
+      "title_fa": "One of the world’s largest insects is making an incredible comeback",
+      "title_en": "One of the world’s largest insects is making an incredible comeback",
+      "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+      "summary_fa": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+      "summary_en": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 17:35:33 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -975246,6 +976968,27 @@
       }
     },
     {
+      "id": "d37e3969915899b2f6f4960c3d8aeff7",
+      "title": "We know what works in schools: this government plan is not it",
+      "title_fa": "We know what works in schools: this government plan is not it",
+      "title_en": "We know what works in schools: this government plan is not it",
+      "summary": "Powell’s proposed curriculum changes will cloud the clear focus on high academic standards that secured a better education for England’s young people",
+      "summary_fa": "Powell’s proposed curriculum changes will cloud the clear focus on high academic standards that secured a better education for England’s young people",
+      "summary_en": "Powell’s proposed curriculum changes will cloud the clear focus on high academic standards that secured a better education for England’s young people",
+      "link": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
+      "source": "Financial Times",
+      "published_at": "Fri, 04 Dec 2026 14:50:50 GMT",
+      "date_iso": "2026-12-05",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc08dd85-016c-4732-9714-b547de8b0526.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "39c49a0e58502b6eaa1432b6ec651fde",
       "title": "From Commitment to Action: Saudi Arabia Advancing Clean Cooking Through Global Partnerships",
       "title_fa": "From Commitment to Action: Saudi Arabia Advancing Clean Cooking Through Global Partnerships",
@@ -975582,6 +977325,27 @@
       }
     },
     {
+      "id": "f461f76b995f2f8de68852a068893ea2",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "title_fa": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "title_en": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "summary_fa": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "summary_en": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 13:28:02 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "4ade38c1e90aeaecfb5b4a32e8bdcfe5",
       "title": "Wall Street to launch all-night share trading",
       "title_fa": "Wall Street to launch all-night share trading",
@@ -975721,6 +977485,27 @@
       "date_iso": "2026-12-04",
       "category": "سیاست",
       "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6b01ad9b805c453276e33bff0c8dd923",
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "title_fa": "Scientists discover fish from the 1800s still swimming in an American river",
+      "title_en": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "summary_fa": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "summary_en": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 12:53:21 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -975993,6 +977778,27 @@
       "published_at": "Fri, 04 Dec 2026 11:57:37 GMT",
       "date_iso": "2026-12-04",
       "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6d7df043d14b3a72a49bd8138875d3a3",
+      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "title_fa": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "title_en": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+      "summary_fa": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+      "summary_en": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "source": "Science Daily",
+      "published_at": "Fri, 04 Dec 2026 11:48:15 EST",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
       "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
@@ -985641,6 +987447,153 @@
       }
     },
     {
+      "id": "68fa8bbe94186798352fd188e097a515",
+      "title": "What’s going on with AI and Internet encryption?",
+      "title_fa": "What’s going on with AI and Internet encryption?",
+      "title_en": "What’s going on with AI and Internet encryption?",
+      "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-xWe round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+      "summary_fa": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-xWe round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+      "summary_en": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-xWe round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+      "link": "https://www.nature.com/articles/d41586-026-03989-x",
+      "source": "Nature",
+      "published_at": "2026-12-05 00:59",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ca9a85e94060f84a32fbd59b2846427c",
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "title_fa": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "title_en": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2Race to develop engineered tissue for damaged hearts heats up.",
+      "summary_fa": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2Race to develop engineered tissue for damaged hearts heats up.",
+      "summary_en": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2Race to develop engineered tissue for damaged hearts heats up.",
+      "link": "https://www.nature.com/articles/d41586-026-03930-2",
+      "source": "Nature",
+      "published_at": "2026-12-05 00:59",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "adbbe10c574481fa4f4cf5cfee3f5b78",
+      "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "title_fa": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "title_en": "The super El Niño is peaking — forecasts for 2027 are ominous",
+      "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+      "summary_fa": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+      "summary_en": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+      "link": "https://www.nature.com/articles/d41586-026-03976-2",
+      "source": "Nature",
+      "published_at": "2026-12-05 00:59",
+      "date_iso": "2026-12-05",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4d11ad1338407f7973e9c2b3fbea709a",
+      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+      "title_fa": "83% of businesses delete data to cut costs – and most regret it, study shows",
+      "title_en": "83% of businesses delete data to cut costs – and most regret it, study shows",
+      "summary": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.",
+      "summary_fa": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.",
+      "summary_en": "Companies are deleting data to save money only to discover they need it later. Seagate’s new report reveals the costly consequences and why AI is changing the data retention equation.",
+      "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+      "source": "ZDNet",
+      "published_at": "2026-12-04T19:41:01Z",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "cc1f2abd79abe330f7735744667bb2c4",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "title_fa": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "title_en": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "summary_fa": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "summary_en": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "published_at": "2026-12-04T18:32:35-05:00",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "12aa5da62cc6fdbcd818f6fd0733d409",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "title_fa": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "title_en": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "summary_fa": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "summary_en": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "published_at": "2026-12-04T17:57:28-05:00",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e0a9f9c179f7c059bd9884fe5e250dfc",
+      "title": "Drugs aren’t good for everyone",
+      "title_fa": "Drugs aren’t good for everyone",
+      "title_en": "Drugs aren’t good for everyone",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+      "summary_fa": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+      "summary_en": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",
+      "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "source": "The Verge",
+      "published_at": "2026-12-04T17:57:14-05:00",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "cc01b8f130b098279462d76f741e00f8",
       "title": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
       "title_fa": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
@@ -985680,6 +987633,48 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "name": "آمریکا"
+      }
+    },
+    {
+      "id": "dd187742e20eca8b498f911c11e4fc6a",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "title_fa": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "title_en": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+      "summary_fa": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+      "summary_en": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+      "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "source": "The Verge",
+      "published_at": "2026-12-04T16:42:36-05:00",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a55f419f946abecacca337e782a7e38f",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "title_fa": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "summary_fa": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "summary_en": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "published_at": "2026-12-04T13:45:03-05:00",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -986180,6 +988175,27 @@
       "category": "فناوری و AI",
       "region": "بین‌المللی",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aislopGettyImages-2274652921.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5de11ab24d0fd7a4c92c21e6b29a8d24",
+      "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+      "title_fa": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+      "title_en": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+      "summary": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "summary_fa": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "summary_en": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+      "source": "ZDNet",
+      "published_at": "2026-12-03T17:46:26Z",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GPTZERO-Linkedin.jpg",
       "geo": {
         "lat": 20.0,
         "lng": 0.0,
@@ -1071801,6 +1073817,27 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "name": "آمریکا"
+      }
+    },
+    {
+      "id": "621b91acb1ea7e9b8823441a1b729ff7",
+      "title": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
+      "title_fa": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
+      "title_en": "You can thank your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
+      "summary": "Amazon’s ‘Alexa, thank my driver’ campaign is back for a limited time.",
+      "summary_fa": "Amazon’s ‘Alexa, thank my driver’ campaign is back for a limited time.",
+      "summary_en": "Amazon’s ‘Alexa, thank my driver’ campaign is back for a limited time.",
+      "link": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/",
+      "source": "ZDNet",
+      "published_at": "2022-12-08T19:18:13Z",
+      "date_iso": "2026-12-05",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/ef7db00c-7432-4263-a403-65d01f2c4e86.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     }
   ]
