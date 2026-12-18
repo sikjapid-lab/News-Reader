@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-18 15:30:09",
-  "total_count": 54474,
+  "last_update": "2026-12-18 20:00:15",
+  "total_count": 54540,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -445829,6 +445829,27 @@
       "published_at": "Thu, 17 Dec 2026 21:33:21 GMT",
       "date_iso": "2026-12-17",
       "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "97b1c53d73e3cb60bc9c3edf88a7b15d",
+      "title": "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution",
+      "title_fa": "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution",
+      "title_en": "Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution",
+      "summary": "The deposed Venezuelan leader and his wife are accused of drug trafficking and torture.",
+      "summary_fa": "The deposed Venezuelan leader and his wife are accused of drug trafficking and torture.",
+      "summary_en": "The deposed Venezuelan leader and his wife are accused of drug trafficking and torture.",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+      "source": "Washington Post",
+      "published_at": "Thu, 17 Dec 2026 21:29:44 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
       "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
@@ -961470,6 +961491,888 @@
       }
     },
     {
+      "id": "4ce927d0a0e8dd3f056a1eb25a8b8c85",
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "title_fa": "Serbia raises death toll from arms factory explosions to 16 people",
+      "title_en": "Serbia raises death toll from arms factory explosions to 16 people",
+      "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "summary_fa": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "summary_en": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 19:47:42 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "11b2adbf59923c68f130944cde34aad8",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "title_fa": "Foxfire is the key to this wooden necklace's green glow",
+      "title_en": "Foxfire is the key to this wooden necklace's green glow",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "summary_fa": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "summary_en": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 19:40:03 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "94e85b1680a0e8435b4353dab7acd001",
+      "title": "Ukraine’s ambassador to UK resigns from high-profile post",
+      "title_fa": "Ukraine’s ambassador to UK resigns from high-profile post",
+      "title_en": "Ukraine’s ambassador to UK resigns from high-profile post",
+      "summary": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+      "summary_fa": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+      "summary_en": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander",
+      "link": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 18 Dec 2026 19:36:08 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F94c011de-1280-4a35-9f65-7495b6ad2e03.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "name": "اوکراین"
+      }
+    },
+    {
+      "id": "3f87298b4954c8a5a09e7b917908ccf5",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "title_fa": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "title_en": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_fa": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 19:31:31 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "bea3c6250c23da520fb35be9054ff865",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "title_fa": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "title_en": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "summary_fa": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "summary_en": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 19:25:48 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4fbbf5e3ebd24a266ef1da229a52a77a",
+      "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+      "title_fa": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+      "title_en": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+      "summary": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+      "summary_fa": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+      "summary_en": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+      "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 19:21:27 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f1d0f1b62041f2f42b1d4bdc822c9a1f",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "title_fa": "Google launches Gemini Helium AI model that can cut coding costs",
+      "title_en": "Google launches Gemini Helium AI model that can cut coding costs",
+      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "summary_fa": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "summary_en": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 19:20:57 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "bde910843d1863e4bf95d87b597d3c49",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "title_fa": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "title_en": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "summary_fa": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "summary_en": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 18 Dec 2026 19:09:26 GMT",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b9e7d37f42539599f703ddcdce0eb61e",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "title_fa": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "title_en": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "summary_fa": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "summary_en": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 19:01:45 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "7036c0c88d0f8615819c054a8bbc8cd7",
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "title_fa": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "title_en": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "summary_fa": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "summary_en": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 18:50:52 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "83ba3f86bb8646a3b1a29b9747e71297",
+      "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+      "title_fa": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+      "title_en": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+      "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "summary_fa": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "summary_en": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 18:49:14 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "28c16c3b5f39a90c476e06a126d1cf34",
+      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "title_fa": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "title_en": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+      "summary_fa": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+      "summary_en": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 18:46:43 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "0f7c6d8a2e4e05dbb463bf8845d67117",
+      "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+      "title_fa": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+      "title_en": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+      "summary": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+      "summary_fa": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+      "summary_en": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 18:45:27 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c5de1eb914ad317d7090f7de8e52b6c5",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title_fa": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title_en": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "summary_fa": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "summary_en": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 18:41:54 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c6e92c60d2d4afe733a13a186fdc9ade",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "title_fa": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "summary_fa": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "summary_en": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 18:38:32 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "name": "چین"
+      }
+    },
+    {
+      "id": "c482e88a047055b807e9dcd70e55a489",
+      "title": "Warren Buffett’s will is full of information — but is it too much information?",
+      "title_fa": "Warren Buffett’s will is full of information — but is it too much information?",
+      "title_en": "Warren Buffett’s will is full of information — but is it too much information?",
+      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "summary_fa": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "summary_en": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 18:37:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-13449975",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c98e1c52e13182dcdf84c03386b9e522",
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "title_fa": "Robinhood users trading with Grok AI can opt out of human controls",
+      "title_en": "Robinhood users trading with Grok AI can opt out of human controls",
+      "summary": "Retail-focused brokerages are competing to make AI available to traders",
+      "summary_fa": "Retail-focused brokerages are competing to make AI available to traders",
+      "summary_en": "Retail-focused brokerages are competing to make AI available to traders",
+      "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 18 Dec 2026 18:34:38 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F62352dec-756f-4635-a525-8145a50001d8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "cd13dc4459b73d50af5e58fb5190e196",
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "title_fa": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "title_en": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+      "summary_fa": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+      "summary_en": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 18:25:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-67772216",
+      "geo": {
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "name": "چین"
+      }
+    },
+    {
+      "id": "a73a9d3e026adcab1933fac1cb36617f",
+      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+      "title_fa": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+      "title_en": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+      "summary": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+      "summary_fa": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+      "summary_en": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 18:23:18 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "0989784829443a00edefa3ebb302bc35",
+      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "title_fa": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "title_en": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+      "summary_fa": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+      "summary_en": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
+      "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 18:15:23 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "730908460811f67d59ac333d7c27739f",
+      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+      "title_fa": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+      "title_en": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+      "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "summary_fa": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "summary_en": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 18:14:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-65199147",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8c41f89d7b8cc8e4f6b8d78432df514c",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "title_fa": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "title_en": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "summary_fa": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "summary_en": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 17:59:32 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "00f81d62a5e368a2705e68b992081ad3",
+      "title": "US farm bill passes Senate, heads to Trump for signature",
+      "title_fa": "US farm bill passes Senate, heads to Trump for signature",
+      "title_en": "US farm bill passes Senate, heads to Trump for signature",
+      "summary": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+      "summary_fa": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+      "summary_en": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 17:58:07 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "53e45094714cab4085377b82f5e2d2c3",
+      "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "title_fa": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "title_en": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+      "summary": "Bonds have shined since the stock market has tumbled from its early October high",
+      "summary_fa": "Bonds have shined since the stock market has tumbled from its early October high",
+      "summary_en": "Bonds have shined since the stock market has tumbled from its early October high",
+      "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 17:51:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-60527014",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "46231b059610a3bdfd61707f447e1d4d",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "title_fa": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "title_en": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "summary_fa": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "summary_en": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 17:50:23 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "cc9ae4518175d3601a0ac40e0350330f",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "title_fa": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "title_en": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "summary_fa": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "summary_en": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 17:45:32 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5b479c06fc73adbf4642bc42483c4a19",
+      "title": "Here’s the setup for tech stocks to rally through the end of the year",
+      "title_fa": "Here’s the setup for tech stocks to rally through the end of the year",
+      "title_en": "Here’s the setup for tech stocks to rally through the end of the year",
+      "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "summary_fa": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "summary_en": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 17:44:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-12789021",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "44066732b5ca8202a6dd6a19cc37cf72",
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "title_fa": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "title_en": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+      "summary_fa": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+      "summary_en": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 17:38:45 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "df251324f233bc993c7683fec3da13cd",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "title_fa": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "title_en": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "summary_fa": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "summary_en": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 17:23:52 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "7c5ccfda7c4978e219d90b4e05320dee",
+      "title": "2026 in Pictures",
+      "title_fa": "2026 in Pictures",
+      "title_en": "2026 in Pictures",
+      "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
+      "summary_fa": "New York Times photographers showcase some of their most powerful images of 2026.",
+      "summary_en": "New York Times photographers showcase some of their most powerful images of 2026.",
+      "link": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 17:11:59 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "77818375bf276d51c513881d39d4573c",
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "title_fa": "Belgian forgery investigators seize thousands of artworks",
+      "title_en": "Belgian forgery investigators seize thousands of artworks",
+      "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+      "summary_fa": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+      "summary_en": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 17:04:16 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "cce442892be277b173ee7863d2870a06",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "title_fa": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "title_en": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "summary_fa": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "summary_en": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 17:00:22 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "0e253713590802c59e1f76830c07bbf0",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "title_fa": "Edible \"battery noodles\" used to power implants",
+      "title_en": "Edible \"battery noodles\" used to power implants",
+      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "summary_fa": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "summary_en": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 17:00:17 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6f7ed88fc82c871b1518dc4a1445ec7d",
+      "title": "Shootout in Glenville: Uncovered",
+      "title_fa": "Shootout in Glenville: Uncovered",
+      "title_en": "Shootout in Glenville: Uncovered",
+      "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+      "summary_fa": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+      "summary_en": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+      "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "0ec96ac8abed41b91b08f12cc679cde5",
+      "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "title_fa": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "title_en": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "summary_fa": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "summary_en": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 16:59:15 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5a3f45f49e9a1966b5e72844a1aa221c",
+      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "title_fa": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "title_en": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "summary_fa": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "summary_en": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 16:35:11 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "fcf089164f3c7a3cd5e8c9d22060bf4f",
+      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "title_fa": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "title_en": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "summary_fa": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "summary_en": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 16:34:30 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "4da638f2842ee2e7972c45e4fa5035ce",
+      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "title_fa": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "title_en": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "summary_fa": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "summary_en": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 16:34:16 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "866b125d7748bc87a992ef38469c4e1a",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "title_fa": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "summary_fa": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "summary_en": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 16:33:45 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "37253acc829bbde4aaf5797274263997",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "title_fa": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "title_en": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "summary_fa": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "summary_en": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 18 Dec 2026 16:24:32 GMT",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "1929f492bdb60c34d3c5a689356f50a3",
+      "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "title_fa": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "title_en": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+      "summary_fa": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+      "summary_en": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 16:21:49 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "name": "فرانسه"
+      }
+    },
+    {
+      "id": "3a679f0256b3b9aa97cfb6178064cfd6",
+      "title": "Russian strike sets wooden Ukrainian church ablaze",
+      "title_fa": "Russian strike sets wooden Ukrainian church ablaze",
+      "title_en": "Russian strike sets wooden Ukrainian church ablaze",
+      "summary": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+      "summary_fa": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+      "summary_en": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 16:17:39 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
       "id": "0058992ba8cd0e8f99f3e1b1ab41de0a",
       "title": "EU climate fund sends €314 million to gas and biomass projects despite green investment push",
       "title_fa": "EU climate fund sends €314 million to gas and biomass projects despite green investment push",
@@ -961484,6 +962387,69 @@
       "category": "سیاست",
       "region": "اروپا",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3bbb747f84fa3482f29fcd7d224f7e4e",
+      "title": "The twisted victory of globalisation",
+      "title_fa": "The twisted victory of globalisation",
+      "title_en": "The twisted victory of globalisation",
+      "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "summary_fa": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "summary_en": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+      "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+      "source": "Financial Times",
+      "published_at": "Fri, 18 Dec 2026 16:00:09 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F41e11514-26b7-4cff-bb79-148ab8bb5de7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8c7e80cc85564944677ea6d2fd9ee402",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "title_fa": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "summary_fa": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "summary_en": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired",
+      "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": null,
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "1f3beb4439700b8291feb5a48726ee15",
+      "title": "Burnham has a plan — but can he pay for it?",
+      "title_fa": "Burnham has a plan — but can he pay for it?",
+      "title_en": "Burnham has a plan — but can he pay for it?",
+      "summary": "The PM’s opponents are right to frame it as 10 years of tax rises",
+      "summary_fa": "The PM’s opponents are right to frame it as 10 years of tax rises",
+      "summary_en": "The PM’s opponents are right to frame it as 10 years of tax rises",
+      "link": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Fri, 18 Dec 2026 15:58:50 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0634a933-4c6f-4a97-9771-1b8c72014fb8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "geo": {
         "lat": 20.0,
         "lng": 0.0,
@@ -961554,6 +962520,27 @@
       }
     },
     {
+      "id": "3c9cfcf4ff929659421ba0a4edb8d123",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "title_fa": "Family offices butt heads as they try to boost headcount",
+      "title_en": "Family offices butt heads as they try to boost headcount",
+      "summary": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "summary_fa": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "summary_en": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 15:54:28 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "d23b751646f0e15bde039e17ef1efb41",
       "title": "Magnitude 7.2 earthquake strikes off northern Japan",
       "title_fa": "Magnitude 7.2 earthquake strikes off northern Japan",
@@ -961572,6 +962559,111 @@
         "lat": 35.6762,
         "lng": 139.6503,
         "name": "ژاپن"
+      }
+    },
+    {
+      "id": "998fe0c2733396f26a0a6d811f42fdc0",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "title_fa": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "title_en": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "summary": "Is one-handed use obsolete?",
+      "summary_fa": "Is one-handed use obsolete?",
+      "summary_en": "Is one-handed use obsolete?",
+      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "source": "Ars Technica",
+      "published_at": "Fri, 18 Dec 2026 15:47:52 +0000",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ccbd83750530de07511102ab6cee1ff5",
+      "title": "Japan approves record defense budget after U.S. urges it to ‘pull its weight’",
+      "title_fa": "Japan approves record defense budget after U.S. urges it to ‘pull its weight’",
+      "title_en": "Japan approves record defense budget after U.S. urges it to ‘pull its weight’",
+      "summary": "Japan, which is bolstering its military footing amid territorial tensions with China and Russia, raised its defense spending by more than 50 percent.",
+      "summary_fa": "Japan, which is bolstering its military footing amid territorial tensions with China and Russia, raised its defense spending by more than 50 percent.",
+      "summary_en": "Japan, which is bolstering its military footing amid territorial tensions with China and Russia, raised its defense spending by more than 50 percent.",
+      "link": "https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/",
+      "source": "Washington Post",
+      "published_at": "Fri, 18 Dec 2026 15:45:00 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "name": "چین"
+      }
+    },
+    {
+      "id": "f01781b74b47887fc3842d937278eebf",
+      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "title_fa": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "title_en": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "summary": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "summary_fa": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "summary_en": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "link": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 15:41:19 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c4929789d89646cc86371c2510852644",
+      "title": "Argentine lawmaker tears UK flag during Falklands debate",
+      "title_fa": "Argentine lawmaker tears UK flag during Falklands debate",
+      "title_en": "Argentine lawmaker tears UK flag during Falklands debate",
+      "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+      "summary_fa": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+      "summary_en": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 15:38:16 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "e62bfc1ac9381b4ed7361cebb94cd7b1",
+      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+      "title_fa": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+      "title_en": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+      "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+      "summary_fa": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+      "summary_en": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 15:33:47 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -961810,6 +962902,27 @@
       "title": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
       "title_fa": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
       "title_en": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
+      "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+      "summary_fa": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+      "summary_en": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 14:55:45 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "f65f779f7ed11fcbf435e60f6e8ea1d7",
+      "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+      "title_fa": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+      "title_en": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
       "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
       "summary_fa": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
       "summary_en": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
@@ -1049418,6 +1050531,174 @@
       }
     },
     {
+      "id": "79c462554d2a523bc4d940186946ac97",
+      "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "title_fa": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "title_en": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+      "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+      "summary_fa": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+      "summary_en": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+      "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
+      "source": "ZDNet",
+      "published_at": "2026-12-18T19:29:17Z",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a4038f279dd7c070e63330111f6d433b",
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "title_fa": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "title_en": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "summary_fa": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "summary_en": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "source": "ZDNet",
+      "published_at": "2026-12-18T17:52:09Z",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2ee6dbaa13594af6618e8d1d8816e946",
+      "title": "I gave my iPhone a classic iPod makeover – try it for free",
+      "title_fa": "I gave my iPhone a classic iPod makeover – try it for free",
+      "title_en": "I gave my iPhone a classic iPod makeover – try it for free",
+      "summary": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
+      "summary_fa": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
+      "summary_en": "A new app lets you turn your iPhone music library into the iPod interface of your choice.",
+      "link": "https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod/",
+      "source": "ZDNet",
+      "published_at": "2026-12-18T17:50:48Z",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/92f331f9-2422-429f-97bc-f7b4c4997379.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b9dab79358d2f10275494e4936567c6e",
+      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "title_fa": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "title_en": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
+      "summary_fa": "Here’s how to access them, and why they could spell trouble for Siri AI.",
+      "summary_en": "Here’s how to access them, and why they could spell trouble for Siri AI.",
+      "link": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
+      "source": "ZDNet",
+      "published_at": "2026-12-18T16:54:16Z",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-18-at-11.41.57-AM.png",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "0688d0cca7d4f9f3c576dbc74e949bf6",
+      "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+      "title_fa": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+      "title_en": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+      "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+      "summary_fa": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+      "summary_en": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+      "link": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
+      "source": "ZDNet",
+      "published_at": "2026-12-18T16:33:50Z",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2277613283.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6fcc864175cd49227d5845bed3fafebc",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "title_fa": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "title_en": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "summary_fa": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "summary_en": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "source": "The Verge",
+      "published_at": "2026-12-18T14:01:12-05:00",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "19b90b618dc6116ef2c4dd5cfa3c7cf5",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "title_fa": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "title_en": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
+      "summary_fa": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
+      "summary_en": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
+      "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-18T10:21:38-05:00",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "704e76955a97b05a22cff6ec277dd419",
+      "title": "007 First Light is getting a sequel",
+      "title_fa": "007 First Light is getting a sequel",
+      "title_en": "007 First Light is getting a sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
+      "summary_fa": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
+      "summary_en": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
+      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "source": "The Verge",
+      "published_at": "2026-12-18T10:18:04-05:00",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "6aa40e421c7f27364bcd673372457924",
       "title": "The Snap Specs are a disaster",
       "title_fa": "The Snap Specs are a disaster",
@@ -1049583,6 +1050864,111 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c7bc250a7b6fa996394e3f89816e19eb",
+      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "title_fa": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "title_en": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-wAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "summary_fa": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-wAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "summary_en": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-wAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "link": "https://www.nature.com/articles/s41586-026-11216-w",
+      "source": "Nature",
+      "published_at": "2026-12-18 19:59",
+      "date_iso": "2026-12-18",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f8b2d66d9f2568b089f0b333653e8d40",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "title_fa": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "title_en": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-wAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "summary_fa": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-wAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "summary_en": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-wAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "link": "https://www.nature.com/articles/s41586-026-11410-w",
+      "source": "Nature",
+      "published_at": "2026-12-18 19:59",
+      "date_iso": "2026-12-18",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "fc85c21e37dbe134b6b36feb084d1bfb",
+      "title": "Briefing Chat: What's in store for AI in 2027?",
+      "title_fa": "Briefing Chat: What's in store for AI in 2027?",
+      "title_en": "Briefing Chat: What's in store for AI in 2027?",
+      "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-yWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "summary_fa": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-yWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "summary_en": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-yWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "link": "https://www.nature.com/articles/d41586-026-04172-y",
+      "source": "Nature",
+      "published_at": "2026-12-18 19:59",
+      "date_iso": "2026-12-18",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c033a59d11ac8f2afea96bebad2060de",
+      "title": "The setbacks that catapulted these 14 scientists to career success",
+      "title_fa": "The setbacks that catapulted these 14 scientists to career success",
+      "title_en": "The setbacks that catapulted these 14 scientists to career success",
+      "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+      "summary_fa": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+      "summary_en": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+      "link": "https://www.nature.com/articles/d41586-026-04073-0",
+      "source": "Nature",
+      "published_at": "2026-12-18 19:59",
+      "date_iso": "2026-12-18",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "27470500de7cf3d210a89d1db2282e1f",
+      "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "title_fa": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "title_en": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+      "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+      "summary_fa": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+      "summary_en": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+      "link": "https://www.nature.com/articles/d41586-026-03912-4",
+      "source": "Nature",
+      "published_at": "2026-12-18 19:59",
+      "date_iso": "2026-12-18",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
       }
     },
     {
