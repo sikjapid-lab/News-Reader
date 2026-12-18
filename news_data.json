@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-17 23:29:16",
-  "total_count": 54261,
+  "last_update": "2026-12-18 02:39:59",
+  "total_count": 54279,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -445226,6 +445226,48 @@
         "lat": 35.6892,
         "lng": 51.389,
         "name": "ایران"
+      }
+    },
+    {
+      "id": "8551a9f3e6919d99eb41d5ec9960b070",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "title_fa": "New climate fund approves first tranche of $84m for five countries",
+      "title_en": "New climate fund approves first tranche of $84m for five countries",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "summary_fa": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "summary_en": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 23:59:52 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "149dedbe5d90f40cc86ce82e29fa4b0d",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "title_fa": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "title_en": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "summary_fa": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "summary_en": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 17 Dec 2026 23:28:08 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -961323,6 +961365,300 @@
       }
     },
     {
+      "id": "9795ff3cd52e47d136bdddd1dfa932dc",
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title_fa": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title_en": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "summary_fa": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "summary_en": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 02:27:51 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6762,
+        "lng": 139.6503,
+        "name": "ژاپن"
+      }
+    },
+    {
+      "id": "c648588f730a41dc8d72a0d7acb91c10",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "title_fa": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "summary_fa": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "summary_en": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 18 Dec 2026 02:02:10 GMT",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "f23b081e58a2e529936862be6ff5f3e2",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "title_fa": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "title_en": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "summary": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "summary_fa": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "summary_en": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 02:01:52 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3525361318e9d9636570b5c72d66d27f",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "title_fa": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "title_en": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "summary_fa": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "summary_en": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC",
+      "published_at": "Fri, 18 Dec 2026 01:48:52 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "081ade5d74de5000f533da23b06df927",
+      "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "title_fa": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "title_en": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+      "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+      "summary_fa": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+      "summary_en": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+      "link": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+      "source": "NY Times",
+      "published_at": "Fri, 18 Dec 2026 01:38:31 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5eaaf7196eaa42ac8ed77fd0680603ec",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "title_fa": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "title_en": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "summary_fa": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "summary_en": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 01:28:51 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "2f853bb05866ed145bdb47ad452f6925",
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "title_fa": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "title_en": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "summary_fa": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "summary_en": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 01:20:38 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3639b8b2a4ec3f156e1ce0b7bad920c1",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "title_fa": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "title_en": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "summary_fa": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "summary_en": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Fri, 18 Dec 2026 01:07:00 GMT",
+      "date_iso": "2026-12-18",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-51502756",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6494fd6493c2a79ef420003d62ebddf2",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "title_fa": "Republicans defy Trump and override veto to release Epstein files",
+      "title_en": "Republicans defy Trump and override veto to release Epstein files",
+      "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "summary_fa": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "summary_en": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 01:01:40 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8d366fe7f7b66d04b668739768e6b7d3",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "title_fa": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "title_en": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "summary_fa": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "summary_en": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 18 Dec 2026 00:34:48 GMT",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "0943c2ef3b329e433704d0af1dffe7c3",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title_fa": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title_en": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "summary_fa": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "summary_en": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3a7c1b9c86c1a5ae2a773046ec12d366",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "title_fa": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "title_en": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "summary_fa": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "summary_en": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 00:21:30 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3393dc5511be43d1766d8a73d15351a9",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "title_fa": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "title_en": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "summary_fa": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "summary_en": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 00:07:56 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "c0497930f14303ece82e6a210c329391",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "title_fa": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "title_en": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "summary_fa": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "summary_en": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "date_iso": "2026-12-18",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
       "id": "e3280b03df4c152957c98f7ce8d8a3b8",
       "title": "استرالیا توصیه های سفر به لائوس را به دلیل اعلام اتهامات مربوط به مسمومیت انبوه با متانول به روز می کند",
       "title_fa": "استرالیا توصیه های سفر به لائوس را به دلیل اعلام اتهامات مربوط به مسمومیت انبوه با متانول به روز می کند",
@@ -1045299,6 +1045635,48 @@
         "lat": 35.6892,
         "lng": 51.389,
         "name": "ایران"
+      }
+    },
+    {
+      "id": "df4f81585e90d7b0262f64602257868d",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "title_fa": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "title_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "summary_fa": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "summary_en": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "published_at": "2026-12-17T21:01:55-05:00",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "dd7616f9f1528ffc5718e1f9db1b59e7",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "title_fa": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "title_en": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "summary_fa": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "summary_en": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "published_at": "2026-12-17T18:52:44-05:00",
+      "date_iso": "2026-12-18",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
