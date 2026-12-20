@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-20 20:00:20",
-  "total_count": 54959,
+  "last_update": "2026-12-20 23:22:50",
+  "total_count": 54979,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -576626,6 +576626,300 @@
       }
     },
     {
+      "id": "4980b995991c73808ad1a6842df0f3fc",
+      "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+      "title_fa": "SpaceX postpones Starship launch after leak derails latest test flight",
+      "title_en": "SpaceX postpones Starship launch after leak derails latest test flight",
+      "summary": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+      "summary_fa": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+      "summary_en": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+      "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 23:06:26 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5a5ae88329d5ccc522b4d40866c20afb",
+      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "title_fa": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "title_en": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
+      "summary_fa": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
+      "summary_en": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
+      "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 22:44:04 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "933a409a53d969d6a6f6a02250ffc76f",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "title_fa": "SpaceX aborts Starship test flight due to fuel leak",
+      "title_en": "SpaceX aborts Starship test flight due to fuel leak",
+      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "summary_fa": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "summary_en": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 22:39:30 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "7ca862e22a0b5bbbc7f8c8c6f590a8f8",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "title_fa": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "title_en": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "summary_fa": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "summary_en": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 22:28:58 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8367f73ed0c8a7ebbdd65147a977133a",
+      "title": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+      "title_fa": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+      "title_en": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+      "summary": "From 1 April 2027, passengers on flights to or from Paris-Charles de Gaulle will pay a €1.07 tax to help finance a new rail link to the city centre.",
+      "summary_fa": "From 1 April 2027, passengers on flights to or from Paris-Charles de Gaulle will pay a €1.07 tax to help finance a new rail link to the city centre.",
+      "summary_en": "From 1 April 2027, passengers on flights to or from Paris-Charles de Gaulle will pay a €1.07 tax to help finance a new rail link to the city centre.",
+      "link": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 21:55:31 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "name": "فرانسه"
+      }
+    },
+    {
+      "id": "b499a68317b72e9b18a667c0f5b1ec41",
+      "title": "France: Two teenagers charged over alleged plot to attack LFI HQ",
+      "title_fa": "France: Two teenagers charged over alleged plot to attack LFI HQ",
+      "title_en": "France: Two teenagers charged over alleged plot to attack LFI HQ",
+      "summary": "Information revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.",
+      "summary_fa": "Information revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.",
+      "summary_en": "Information revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.",
+      "link": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 21:48:46 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "name": "فرانسه"
+      }
+    },
+    {
+      "id": "da48b7271b0899f79520025ab23b389a",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "title_fa": "What will the end of the UN mission in Lebanon mean?",
+      "title_en": "What will the end of the UN mission in Lebanon mean?",
+      "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "summary_fa": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "summary_en": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 21:16:55 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2ce39af67a16053e17ba9d84af13367b",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "title_fa": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "title_en": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "summary_fa": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "summary_en": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 20:47:08 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "0f87475c7030e4a81b097f6b60477afb",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "title_fa": "Local New York governments sue Trump over Lake Ontario name change",
+      "title_en": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "summary_fa": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "summary_en": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 20:40:02 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ffa5df58974623d2550c784f9904069f",
+      "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "title_fa": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "title_en": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "summary_fa": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "summary_en": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 20:30:37 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F549d921a-fe39-42b1-a167-e63f219939a4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "461a944163214bd62d109d66ebd5abbf",
+      "title": "A Deadly Virus Nears a Megacity",
+      "title_fa": "A Deadly Virus Nears a Megacity",
+      "title_en": "A Deadly Virus Nears a Megacity",
+      "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+      "summary_fa": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+      "summary_en": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+      "link": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+      "source": "NY Times",
+      "published_at": "Sun, 20 Dec 2026 20:22:25 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/21int-theworld-ebola-city-promo/21int-theworld-ebola-city-promo-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "04d4c4ab84f29276dd46dfa86a24b57d",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "title_fa": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "title_en": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "summary_fa": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "summary_en": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 20:19:08 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "45237cea274284c1e885c02b7c8b5e35",
+      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "title_fa": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "title_en": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+      "summary": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "summary_fa": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "summary_en": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+      "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 20:08:41 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "947d962e96c19f5d3ec85cabfdcc6a4c",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "title_fa": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "title_en": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "summary_fa": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "summary_en": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 20:01:23 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "59fb3547342982db9c863e89e4c14ffb",
       "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
       "title_fa": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
@@ -576689,6 +576983,27 @@
       }
     },
     {
+      "id": "4f32404c5e9df86afbc5b49ed583228c",
+      "title": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
+      "title_fa": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
+      "title_en": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
+      "summary": "Goki Tajima and Mizuki Sugimura struck gold for Japan, while Ilia Sulamanidze added another Masters title to his collection. Celia Cancan defeated the reigning world champion, and Muzaffarbek Turoboyev closed the 2026 World Judo Tour with a spectacular ippon.",
+      "summary_fa": "Goki Tajima and Mizuki Sugimura struck gold for Japan, while Ilia Sulamanidze added another Masters title to his collection. Celia Cancan defeated the reigning world champion, and Muzaffarbek Turoboyev closed the 2026 World Judo Tour with a spectacular ippon.",
+      "summary_en": "Goki Tajima and Mizuki Sugimura struck gold for Japan, while Ilia Sulamanidze added another Masters title to his collection. Celia Cancan defeated the reigning world champion, and Muzaffarbek Turoboyev closed the 2026 World Judo Tour with a spectacular ippon.",
+      "link": "https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 19:26:39 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
       "id": "815636d7646b74d6c26f9679f9e58725",
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "title_fa": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -576707,6 +577022,27 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d2134fef67206dfada79927cea7c5b67",
+      "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+      "title_fa": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+      "title_en": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+      "summary": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
+      "summary_fa": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
+      "summary_en": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
+      "link": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 19:04:32 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
       }
     },
     {
@@ -576878,6 +577214,27 @@
       }
     },
     {
+      "id": "1dca71f196bb49dc352a7d98333c808c",
+      "title": "Latest news bulletin | December 20th, 2026 – Evening",
+      "title_fa": "Latest news bulletin | December 20th, 2026 – Evening",
+      "title_en": "Latest news bulletin | December 20th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_fa": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_en": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 18:00:26 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
       "id": "5fa58994805be8954bf242c065244a99",
       "title": "Record numbers of people fly home for Christmas",
       "title_fa": "Record numbers of people fly home for Christmas",
@@ -576896,6 +577253,27 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f041c824aac5e19df2d45d9e000666c4",
+      "title": "China’s AI industry is in a dark mood",
+      "title_fa": "China’s AI industry is in a dark mood",
+      "title_en": "China’s AI industry is in a dark mood",
+      "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "summary_fa": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "summary_en": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 18:00:01 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbccfc3e8-388a-40cf-a02d-c91b8de04327.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "name": "چین"
       }
     },
     {
@@ -576938,6 +577316,27 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "97022f81547fac3c019f40a7cc26d401",
+      "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "title_fa": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "title_en": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "summary": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+      "summary_fa": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+      "summary_en": "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.",
+      "link": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+      "source": "EuroNews",
+      "published_at": "Sun, 20 Dec 2026 17:42:17 +0100",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -577253,6 +577652,27 @@
         "lat": 31.5017,
         "lng": 34.4668,
         "name": "غزه"
+      }
+    },
+    {
+      "id": "501bbbaa0ad54aab6ecbeb2b8ce31982",
+      "title": "There are two affordability crises",
+      "title_fa": "There are two affordability crises",
+      "title_en": "There are two affordability crises",
+      "summary": "Households can’t afford daily life and governments cannot afford to protect them",
+      "summary_fa": "Households can’t afford daily life and governments cannot afford to protect them",
+      "summary_en": "Households can’t afford daily life and governments cannot afford to protect them",
+      "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 16:00:01 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6ed215e3-6ff7-49d4-aaeb-37677866dcdd.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
