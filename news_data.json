@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-20 16:06:18",
-  "total_count": 54931,
+  "last_update": "2026-12-20 20:00:20",
+  "total_count": 54959,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -576626,6 +576626,363 @@
       }
     },
     {
+      "id": "59fb3547342982db9c863e89e4c14ffb",
+      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "title_fa": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "title_en": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "summary_fa": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "summary_en": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 19:36:20 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92dc5de1-bcec-4aaa-880a-a4dc9da25413.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "51e226017a4fa3743c57d43382687b2e",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "title_fa": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "title_en": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "summary_fa": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "summary_en": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 19:32:57 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "16e956c8306f4f1fabc190f1bfdfd2a5",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "title_fa": "Anthropic to block Claude from being used to pretrain new AI models",
+      "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "summary_fa": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "summary_en": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 19:30:58 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "815636d7646b74d6c26f9679f9e58725",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "title_fa": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "title_en": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "summary_fa": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "summary_en": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 19:06:43 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "703c7aef436b274d90e16be7f2e93f29",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "title_fa": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "title_en": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "summary_fa": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "summary_en": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 18:37:44 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "7b981ef9731ee7bb4e89aca6260cc968",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "title_fa": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "title_en": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "summary_fa": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "summary_en": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 18:33:17 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "614bef0fad46b43b2cd8198bd369401b",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "title_fa": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "title_en": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "summary_fa": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "summary_en": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 18:25:29 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "341b93ccf3aa4c1b967c834698136903",
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "title_fa": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "title_en": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "summary_fa": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "summary_en": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 18:18:35 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "41f4c3513df827159e46bfa3f627bd14",
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "title_fa": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "title_en": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "summary_fa": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "summary_en": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 18:18:29 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4778680870a7e8db74afa6c3a5a079bb",
+      "title": "Burnham orders inquiry to find source of briefing against King Charles",
+      "title_fa": "Burnham orders inquiry to find source of briefing against King Charles",
+      "title_en": "Burnham orders inquiry to find source of briefing against King Charles",
+      "summary": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+      "summary_fa": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+      "summary_en": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+      "link": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 18:13:01 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3d2f7af9-cdb3-4662-89b3-b508d488cbc5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "9b0591e8139499e06c30c1226a4cca25",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "title_fa": "Chile suspends Anglo American copper mine after toxic river spill",
+      "title_en": "Chile suspends Anglo American copper mine after toxic river spill",
+      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "summary_fa": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "summary_en": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 18:09:55 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "56210de74a7fe67833cb2333872a226a",
+      "title": "French police arrest hundreds as mass protests disrupt Christmas season",
+      "title_fa": "French police arrest hundreds as mass protests disrupt Christmas season",
+      "title_en": "French police arrest hundreds as mass protests disrupt Christmas season",
+      "summary": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+      "summary_fa": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+      "summary_en": "More than 70,000 people took to the streets to demonstrate against rising costs, and tear gas was used in some areas. Retailers reported a sharp drop in Christmas shopping.",
+      "link": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
+      "source": "Washington Post",
+      "published_at": "Sun, 20 Dec 2026 18:05:00 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5fa58994805be8954bf242c065244a99",
+      "title": "Record numbers of people fly home for Christmas",
+      "title_fa": "Record numbers of people fly home for Christmas",
+      "title_en": "Record numbers of people fly home for Christmas",
+      "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "summary_fa": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "summary_en": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 20 Dec 2026 18:00:01 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F834c4d25-9dc0-40fc-87d0-31baa0a5e958.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "08cc0f3f2fdc77c251a3d2cd8b2f1c0e",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "title_fa": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "title_en": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "summary": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "summary_fa": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "summary_en": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 17:55:17 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "11760e5db374caff96f0bc9c5e2f87ea",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "title_fa": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "title_en": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "summary": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "summary_fa": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "summary_en": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 17:46:07 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "529f75114bb5af0408a28e0053bf4d75",
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "title_fa": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "title_en": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "summary_fa": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "summary_en": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 17:39:17 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2dca4fc82da62cdd270e4b3a252bc48f",
+      "title": "Hezbollah supporters hold mass protest in Beirut",
+      "title_fa": "Hezbollah supporters hold mass protest in Beirut",
+      "title_en": "Hezbollah supporters hold mass protest in Beirut",
+      "summary": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+      "summary_fa": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+      "summary_en": "The protest was the largest demonstration so far against the decision to refer a Hezbollah explosives-smuggling case to a judicial body with expansive powers.",
+      "link": "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
+      "source": "Washington Post",
+      "published_at": "Sun, 20 Dec 2026 17:35:00 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "514694b9a50e4a066d0feb839937c47b",
       "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
       "title_fa": "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
@@ -576647,6 +577004,48 @@
       }
     },
     {
+      "id": "74786f4aea82f96bb815ae0e6ccbd506",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "title_fa": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "title_en": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "summary_fa": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "summary_en": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "source": "NY Times",
+      "published_at": "Sun, 20 Dec 2026 16:54:43 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "2faba7b4b1515f169de7746f069b1841",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "title_fa": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "title_en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "summary_fa": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "summary_en": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 16:46:28 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
       "id": "02d56be0cb5dbc8c78553a1abeb25f87",
       "title": "Sistine Chapel frescoes threatened by new white patina opposite Last Judgement",
       "title_fa": "Sistine Chapel frescoes threatened by new white patina opposite Last Judgement",
@@ -576660,6 +577059,69 @@
       "date_iso": "2026-12-20",
       "category": "سیاست",
       "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3d20f8a8c6a674d1f7d85a76d48b51e7",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "title_fa": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "title_en": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "summary_fa": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "summary_en": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 16:39:47 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "60dc3c6de443172e4a4547dae867ba1f",
+      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "title_fa": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "title_en": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+      "summary_fa": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+      "summary_en": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "source": "NY Times",
+      "published_at": "Sun, 20 Dec 2026 16:34:34 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "2c946627c338c71c5e76602d8a89053c",
+      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "title_fa": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "title_en": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "summary": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+      "summary_fa": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+      "summary_en": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+      "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+      "source": "CNBC",
+      "published_at": "Sun, 20 Dec 2026 16:30:02 GMT",
+      "date_iso": "2026-12-20",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -576686,6 +577148,48 @@
         "lat": 51.5074,
         "lng": -0.1278,
         "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "31c9ebe2d156bc28a2b62ee02e8a5fcc",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "title_fa": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "title_en": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "summary_fa": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "summary_en": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Sun, 20 Dec 2026 16:23:27 GMT",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5a20f3c0227b7e1f7072410aa7a62db6",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "title_fa": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "title_en": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "summary_fa": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "summary_en": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 16:17:54 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
       }
     },
     {
@@ -576728,6 +577232,48 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f9674ed0e6126717068e32aefbaf0669",
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "title_fa": "Fourth baby dies from severe cold in Gaza",
+      "title_en": "Fourth baby dies from severe cold in Gaza",
+      "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "summary_fa": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "summary_en": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 16:02:09 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "name": "غزه"
+      }
+    },
+    {
+      "id": "65b3f7d3a8a6e10394593c63dc61417c",
+      "title": "Israel’s Eisenkot condemns violence at anti-government protests",
+      "title_fa": "Israel’s Eisenkot condemns violence at anti-government protests",
+      "title_en": "Israel’s Eisenkot condemns violence at anti-government protests",
+      "summary": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
+      "summary_fa": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
+      "summary_en": "The prime minister told his cabinet he \"will not surrender to violence\" after dozens of police officers were injured in anti-government protests Saturday.",
+      "link": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+      "source": "Washington Post",
+      "published_at": "Sun, 20 Dec 2026 16:00:00 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
       }
     },
     {
@@ -577242,6 +577788,27 @@
       "summary": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
       "summary_fa": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
       "summary_en": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 20 Dec 2026 13:24:25 +0000",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5e73a668466dd2e855d025f795ce91b3",
+      "title": "Arsenal defeat Manchester United 3-2 LIVE: Premier League",
+      "title_fa": "Arsenal defeat Manchester United 3-2 LIVE: Premier League",
+      "title_en": "Arsenal defeat Manchester United 3-2 LIVE: Premier League",
+      "summary": "All our updates as Arsenal beat Man United 3-2 to sink Pochettino's side to the bottom of the Premier League table.",
+      "summary_fa": "All our updates as Arsenal beat Man United 3-2 to sink Pochettino's side to the bottom of the Premier League table.",
+      "summary_en": "All our updates as Arsenal beat Man United 3-2 to sink Pochettino's side to the bottom of the Premier League table.",
       "link": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
       "published_at": "Sun, 20 Dec 2026 13:24:25 +0000",
@@ -577932,6 +578499,27 @@
       "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "title_fa": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "title_en": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "summary_fa": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "summary_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Sun, 20 Dec 2026 11:14:22 GMT",
+      "date_iso": "2026-12-20",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "406d8d1cce4c50411164d53c31dd0492",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "title_fa": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "title_en": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "summary_fa": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "summary_en": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
