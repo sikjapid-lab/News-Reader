@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-24 14:47:57",
-  "total_count": 56022,
+  "last_update": "2026-12-24 20:20:31",
+  "total_count": 56077,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -53483,6 +53483,27 @@
       "category": "سیاست",
       "region": "بین‌المللی",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d399c102f7c59fdb5904c0ad2a8d6206",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "title_fa": "The doctor taking on India's healthcare giants to save children",
+      "title_en": "The doctor taking on India's healthcare giants to save children",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "summary_fa": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "summary_en": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Wed, 23 Dec 2026 22:54:43 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab14/live/af3d96c0-ff7d-11f1-83aa-1be806eb3ef7.jpg",
       "geo": {
         "lat": 20.0,
         "lng": 0.0,
@@ -412826,6 +412847,804 @@
       }
     },
     {
+      "id": "a4bb8835cd6d052ecd27c28d35314a40",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "title_fa": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "title_en": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary_fa": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "summary_en": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 20:00:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-88436405",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "431590cd63b9bcd51b78baede403c87d",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "title_fa": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "title_en": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "summary_fa": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "summary_en": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 19:52:23 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2e65a3c666dab2c69ca918754df2aa42",
+      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "title_fa": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "title_en": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "summary": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "summary_fa": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "summary_en": "Iraqi gov't reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 19:36:19 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e3f4e8beb5eb257b550c58f77cc924c8",
+      "title": "Why talk of US military action against Cuba is growing",
+      "title_fa": "Why talk of US military action against Cuba is growing",
+      "title_en": "Why talk of US military action against Cuba is growing",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "summary_fa": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "summary_en": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 19:30:36 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c44a97582d799247511aab744be638db",
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "title_fa": "Three killed, several injured in Damascus taxi explosion",
+      "title_en": "Three killed, several injured in Damascus taxi explosion",
+      "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "summary_fa": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "summary_en": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 19:28:18 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "223213f3967b182060ecc52e6e096866",
+      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "title_fa": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "title_en": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+      "summary_fa": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+      "summary_en": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 19:17:56 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "34a3086eacd48f7ed99d6dd4b1410058",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "title_fa": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "title_en": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "summary_fa": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "summary_en": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 19:08:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-99240166",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b68d41799a66d20c2919a2088e251efc",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "title_fa": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "title_en": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
+      "summary_fa": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
+      "summary_en": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Washington Post",
+      "published_at": "Thu, 24 Dec 2026 19:00:00 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d78466cc97283b746f82add27c647f27",
+      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "title_fa": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "title_en": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "summary_fa": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "summary_en": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 18:51:14 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "354dd43ab3bd9a2062b95b8898ece87f",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "title_fa": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "title_en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "summary_fa": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "summary_en": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "published_at": "Thu, 24 Dec 2026 18:44:38 +0000",
+      "date_iso": "2026-12-24",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "1c2b6b02caca843153a92083a1d31e32",
+      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "title_fa": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "title_en": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "summary_fa": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "summary_en": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 18:38:02 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f9fcd3c1498a044b8e0d3c24b046c704",
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "title_fa": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "title_en": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+      "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "summary_fa": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "summary_en": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 18:33:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-85477992",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "7674f9ce453c381b7427dce8795fe9b2",
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "title_fa": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "title_en": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "summary_fa": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "summary_en": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 18:24:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-14624165",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ea9cfd8b7651a4d029b5e19d369ca9a3",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "title_fa": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "title_en": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "summary_fa": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "summary_en": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Thu, 24 Dec 2026 18:13:50 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe08fc00c-efd9-4a46-9031-e0029680f6e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "03649617f4ce7744832fa3df6870f629",
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "title_fa": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "title_en": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "summary_fa": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "summary_en": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "source": "NY Times",
+      "published_at": "Thu, 24 Dec 2026 18:10:23 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "dcf381cb54332ef114bd708fb6d7d566",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "title_fa": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "title_en": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "summary_fa": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "summary_en": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 18:08:52 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "fc69dc2bc34cfaa38896afe5f94f7b03",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "title_fa": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "title_en": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "summary_fa": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "summary_en": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 18:01:52 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "aca8d6d48e1bb21ca3a41ab2e407be55",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "title_fa": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "title_en": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "summary_fa": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "summary_en": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 18:00:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-29429589",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "fe3c34be826e9b2eedc89d5cc5431afd",
+      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "title_fa": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "title_en": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+      "summary_fa": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+      "summary_en": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+      "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 17:59:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-36129012",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e627b23c53bcc000c853f2cd35a4f8c0",
+      "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "title_fa": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "title_en": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+      "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "summary_fa": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "summary_en": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 17:56:22 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "0e7da2f2b6e12a3a81f9e70466a68d91",
+      "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "title_fa": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "title_en": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
+      "summary_fa": "Rates have been stuck in a narrow range and above 7% for several months.",
+      "summary_en": "Rates have been stuck in a narrow range and above 7% for several months.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published_at": "Thu, 24 Dec 2026 17:53:00 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.mktw.net/im-85477479",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "467af36af078171f9d298a735efc6826",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "title_fa": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "title_en": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "summary_fa": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "summary_en": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "source": "NY Times",
+      "published_at": "Thu, 24 Dec 2026 17:44:40 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "17631a65d95fe963b8187ba00c6474ca",
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "title_fa": "Yemen’s children take on the burden of feeding families as war rages",
+      "title_en": "Yemen’s children take on the burden of feeding families as war rages",
+      "summary": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "summary_fa": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "summary_en": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 17:38:04 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "04afdb73613086ddf32107598fdcecb8",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "title_fa": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "title_en": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "summary_fa": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "summary_en": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 17:33:06 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f6de6056570c92169fac86deafdca21b",
+      "title": "The Big Climate Stories You May Have Missed",
+      "title_fa": "The Big Climate Stories You May Have Missed",
+      "title_en": "The Big Climate Stories You May Have Missed",
+      "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+      "summary_fa": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+      "summary_en": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+      "link": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+      "source": "NY Times",
+      "published_at": "Thu, 24 Dec 2026 17:27:07 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24cli-newsletter-overlooked-01-jgqb/24cli-newsletter-overlooked-01-jgqb-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "4a35fb5b6bd3124188443d271b9a2436",
+      "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "title_fa": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "title_en": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+      "summary_fa": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+      "summary_en": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 17:21:51 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "41e2d50337fd4a06f061925478402db9",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "title_fa": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "title_en": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "summary_fa": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "summary_en": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 17:14:35 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "145109f462b5cf0295c4f1c27420abb0",
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "title_fa": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "title_en": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+      "summary_fa": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+      "summary_en": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 17:00:29 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "494f4597de3a49dcbded3bb51b78cb37",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "title_fa": "Belgium's king uses Christmas message to call for end to political crisis",
+      "title_en": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "summary_fa": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "summary_en": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 16:58:08 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "a7b053d53526e50f1bba1efc83d57a0b",
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "title_fa": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "title_en": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+      "summary_fa": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+      "summary_en": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 16:57:21 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "93e2fc92532c91f0df16c083fc0f03fd",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "title_fa": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "title_en": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_fa": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "source": "CNBC",
+      "published_at": "Thu, 24 Dec 2026 16:44:04 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "29c19c855caa1ab51d548a741fce91c5",
+      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "title_fa": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "title_en": "26 miners rescued from flooded gold mine in northern Bolivia",
+      "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "summary_fa": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "summary_en": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 16:36:17 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "e6fae287ded05672d095dd638b1500f0",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "title_fa": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "title_en": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "summary_fa": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "summary_en": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC",
+      "published_at": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ffede0c283435f738ecdb9b33cf76d63",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "title_fa": "Former BP boss lined up as chair of trading house Mercuria",
+      "title_en": "Former BP boss lined up as chair of trading house Mercuria",
+      "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "summary_fa": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "summary_en": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Thu, 24 Dec 2026 16:27:17 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5f8defc0-adce-4e9d-ae40-2d1fb0e55105.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "f071d931aa40c84ec6ce1c3eb439c2f0",
+      "title": "In south Lebanon, Santa arrives in a tank",
+      "title_fa": "In south Lebanon, Santa arrives in a tank",
+      "title_en": "In south Lebanon, Santa arrives in a tank",
+      "summary": "The Christian communities of south Lebanon are celebrating Christmas with the U.N. peacekeepers who have become a lifeline for towns isolated by war. But with the U.N. mandate set to expire, it may be the last time.",
+      "summary_fa": "The Christian communities of south Lebanon are celebrating Christmas with the U.N. peacekeepers who have become a lifeline for towns isolated by war. But with the U.N. mandate set to expire, it may be the last time.",
+      "summary_en": "The Christian communities of south Lebanon are celebrating Christmas with the U.N. peacekeepers who have become a lifeline for towns isolated by war. But with the U.N. mandate set to expire, it may be the last time.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
+      "source": "Washington Post",
+      "published_at": "Thu, 24 Dec 2026 16:26:43 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "6829f241da924b4b69b317c7b97af560",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "title_fa": "Two Indian crew missing after tankers struck off Oman coast",
+      "title_en": "Two Indian crew missing after tankers struck off Oman coast",
+      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "summary_fa": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "summary_en": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 16:04:11 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "dc71655b2bef5a99078b07dbe117881b",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "title_fa": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "title_en": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "summary": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "summary_fa": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "summary_en": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 15:55:10 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "0ea848aa2b1c40b82831849a66897803",
+      "title": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
+      "title_fa": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
+      "title_en": "U.S. and Brazil end diplomatic standoff with deal on ambassador visas",
+      "summary": "The agreement ends a lingering dispute that had strained relations between the hemisphere’s two largest countries.",
+      "summary_fa": "The agreement ends a lingering dispute that had strained relations between the hemisphere’s two largest countries.",
+      "summary_en": "The agreement ends a lingering dispute that had strained relations between the hemisphere’s two largest countries.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/us-brazil-end-diplomatic-standoff-with-deal-ambassador-visas/",
+      "source": "Washington Post",
+      "published_at": "Thu, 24 Dec 2026 15:47:00 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "94ee01adcd578eb50caad00ad45c0b8a",
       "title": "Time in hand: GPHG 2026 luxury watch winners pick their all-time favourites",
       "title_fa": "Time in hand: GPHG 2026 luxury watch winners pick their all-time favourites",
@@ -412865,6 +413684,27 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "name": "واشنگتن"
+      }
+    },
+    {
+      "id": "cc07872f9dc80e64126b2d5e32fa7bee",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title_fa": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title_en": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "summary_fa": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "summary_en": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Thu, 24 Dec 2026 15:31:12 GMT",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -412910,6 +413750,90 @@
       }
     },
     {
+      "id": "af1296767b05c69dcdb9624ed3428726",
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "title_fa": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "title_en": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "summary_fa": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "summary_en": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 15:00:34 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "457310122a0e065dca3c5d2d821589a9",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "title_fa": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "title_en": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "summary_fa": "Watching Earth from spacecraft to understand what living planets look like.",
+      "summary_en": "Watching Earth from spacecraft to understand what living planets look like.",
+      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "source": "Ars Technica",
+      "published_at": "Thu, 24 Dec 2026 15:00:23 +0000",
+      "date_iso": "2026-12-24",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "66d441c06c258bfab86b5e83f0451318",
+      "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+      "title_fa": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+      "title_en": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+      "summary": "As a Christmas pause took hold, fighting diminished and Russia appeared to refrain from missile attacks, but each side accused the other of numerous violations.",
+      "summary_fa": "As a Christmas pause took hold, fighting diminished and Russia appeared to refrain from missile attacks, but each side accused the other of numerous violations.",
+      "summary_en": "As a Christmas pause took hold, fighting diminished and Russia appeared to refrain from missile attacks, but each side accused the other of numerous violations.",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+      "source": "Washington Post",
+      "published_at": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "c792b99bcad3f26db054e7d4d3782af4",
+      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "title_fa": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "title_en": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+      "summary": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+      "summary_fa": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+      "summary_en": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+      "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 14:47:19 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "163ad61142c5bb8f8562c42bbeb7d9b5",
       "title": "Business is booming in the year-round Christmas town",
       "title_fa": "Business is booming in the year-round Christmas town",
@@ -412928,6 +413852,69 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "62651f57a2b64b7d728f546053159876",
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "title_fa": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "title_en": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "summary_fa": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "summary_en": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "source": "NY Times",
+      "published_at": "Thu, 24 Dec 2026 14:43:45 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d19c3d46a87c4c229cd363c2a8e26462",
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "title_fa": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "title_en": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "summary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+      "summary_fa": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+      "summary_en": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 14:39:19 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "ff28c50a8cbdd8b45d721947f49a88aa",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "title_fa": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "title_en": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+      "summary_fa": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+      "summary_en": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Thu, 24 Dec 2026 14:36:36 +0000",
+      "date_iso": "2026-12-24",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "name": "اوکراین"
       }
     },
     {
@@ -413561,6 +414548,27 @@
       }
     },
     {
+      "id": "36539b16a78dc45a592a6507ff16ada1",
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "title_fa": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "title_en": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+      "summary_fa": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+      "summary_en": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+      "source": "Science Daily",
+      "published_at": "Thu, 24 Dec 2026 12:40:53 EST",
+      "date_iso": "2026-12-24",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
       "id": "61cfcb735ac273313093ccc957796efd",
       "title": "German singer serves Christmas goose to 2,500 homeless people in Berlin",
       "title_fa": "German singer serves Christmas goose to 2,500 homeless people in Berlin",
@@ -414149,6 +415157,27 @@
       }
     },
     {
+      "id": "96bc9a2a4a44ddafa7a0f6581b120b5e",
+      "title": "Buying a castle — the ultimate ‘Irish dream’",
+      "title_fa": "Buying a castle — the ultimate ‘Irish dream’",
+      "title_en": "Buying a castle — the ultimate ‘Irish dream’",
+      "summary": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+      "summary_fa": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+      "summary_en": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+      "link": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Thu, 24 Dec 2026 10:59:47 GMT",
+      "date_iso": "2026-12-24",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fab82211b-a0ac-4880-8ee4-740694fa3250.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "3f770bd8b55761a607e99bc99ec4706a",
       "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
       "title_fa": "Israeli strike kills two in Gaza as children’s hospital generator fails",
@@ -414540,6 +415569,27 @@
       "date_iso": "2026-12-24",
       "category": "سیاست",
       "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b52db00476158355f7732d406db9731b",
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "title_fa": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "title_en": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "summary_fa": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "summary_en": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "source": "Science Daily",
+      "published_at": "Thu, 24 Dec 2026 09:22:59 EST",
+      "date_iso": "2026-12-24",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -415052,6 +416102,27 @@
       }
     },
     {
+      "id": "42071f4811ddab05af45d7f097f30ad5",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "title_fa": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "title_en": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "summary_fa": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "summary_en": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "source": "Science Daily",
+      "published_at": "Thu, 24 Dec 2026 06:11:57 EST",
+      "date_iso": "2026-12-24",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "6be32ee20c09a23e4ce59fd3bb187213",
       "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
       "title_fa": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -415112,6 +416183,27 @@
         "lat": 55.7558,
         "lng": 37.6173,
         "name": "روسیه"
+      }
+    },
+    {
+      "id": "d84e45fc2e42e4981bbc63982ccf0583",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "title_fa": "Scientists discover a surprisingly human trait in baboons",
+      "title_en": "Scientists discover a surprisingly human trait in baboons",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "summary_fa": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "summary_en": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "Science Daily",
+      "published_at": "Thu, 24 Dec 2026 05:24:55 EST",
+      "date_iso": "2026-12-24",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -415695,6 +416787,27 @@
       "date_iso": "2026-12-24",
       "category": "سیاست",
       "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "22561c561e4e8a4785284d9d95fa4d6e",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "title_fa": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "title_en": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "summary_fa": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "summary_en": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "Science Daily",
+      "published_at": "Thu, 24 Dec 2026 00:33:48 EST",
+      "date_iso": "2026-12-24",
+      "category": "علم و سلامت",
+      "region": "بین‌المللی",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -1079109,6 +1080222,48 @@
         "lat": 35.6892,
         "lng": 51.389,
         "name": "ایران"
+      }
+    },
+    {
+      "id": "841a27256939b2a58618840b9a4d9174",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_fa": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "summary_fa": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "summary_en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "published_at": "2026-12-24T13:00:00-05:00",
+      "date_iso": "2026-12-24",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "3883863328fc7a0797d6d3e3990b4870",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "title_fa": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "title_en": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "summary_fa": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "summary_en": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-24T10:30:00-05:00",
+      "date_iso": "2026-12-24",
+      "category": "فناوری و AI",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
