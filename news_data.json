@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-25 20:03:27",
-  "total_count": 56240,
+  "last_update": "2026-12-25 23:54:32",
+  "total_count": 56253,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -948387,6 +948387,174 @@
       }
     },
     {
+      "id": "aa30a812dcb5c98af2077aa1952f2f5a",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title_fa": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title_en": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "summary_fa": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "summary_en": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 25 Dec 2026 23:21:36 GMT",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "73bf35607b7555dcd8f4576d6894f992",
+      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "title_fa": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "title_en": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "summary_fa": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "summary_en": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 23:08:46 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "fe5f45e073aa2b5268e3b04b285ce2c0",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "title_fa": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "title_en": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+      "summary_fa": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+      "summary_en": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "source": "NY Times",
+      "published_at": "Fri, 25 Dec 2026 22:45:40 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "2b03a46e947c79cd53d2c5ed5c76ca62",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "title_fa": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "title_en": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "summary_fa": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "summary_en": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 22:13:39 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
+      "id": "506e56dcabf21095de4e4b6476d6eb8f",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "title_fa": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "title_en": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "summary_fa": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "summary_en": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 21:58:09 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "50432d0dfb13ae8d03cbc2f2017ecbc2",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "title_fa": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "title_en": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "summary_fa": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "summary_en": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 25 Dec 2026 21:15:05 GMT",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "7bf0b538a4863e2968741b598cf4b14e",
+      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "title_fa": "UK homeless remain on streets despite PM’s festive pledge",
+      "title_en": "UK homeless remain on streets despite PM’s festive pledge",
+      "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "summary_fa": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "summary_en": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 20:56:10 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "d43b2c21b17fb39e349a57715ab7f380",
+      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "title_fa": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "title_en": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "summary_fa": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "summary_en": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 20:51:52 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "9f0b59fe115712b251827eea66403a49",
       "title": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
       "title_fa": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
@@ -948405,6 +948573,48 @@
         "lat": 20.0,
         "lng": 0.0,
         "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b87b3727d1a33ac0985f70125acd931d",
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "title_fa": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "title_en": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "summary_fa": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "summary_en": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 20:18:38 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.4501,
+        "lng": 30.5234,
+        "name": "اوکراین"
+      }
+    },
+    {
+      "id": "6159f8c6ec8cf43d12816eaf8197ee97",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "title_fa": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "summary_fa": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "summary_en": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 20:12:52 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
       }
     },
     {
@@ -948688,6 +948898,27 @@
       "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
       "summary_fa": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
       "summary_en": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Fri, 25 Dec 2026 17:51:58 +0000",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "6ff359ea1af078fff559619fb95b6692",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "title_fa": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "title_en": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "summary": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "summary_fa": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "summary_en": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
       "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
       "source": "Al Jazeera",
       "published_at": "Fri, 25 Dec 2026 17:51:58 +0000",
@@ -951299,6 +951530,48 @@
       "category": "سیاست",
       "region": "خاورمیانه",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "c261396f17ee02a31e559f47a623726a",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "title_fa": "The Nairobi roundabout home to 50 churches",
+      "title_en": "The Nairobi roundabout home to 50 churches",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "summary_fa": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "summary_en": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 25 Dec 2026 00:09:13 GMT",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "bc2578949d09d9f7e58d13afca5357b1",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "title_fa": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "title_en": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "summary_fa": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "summary_en": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Fri, 25 Dec 2026 00:02:53 GMT",
+      "date_iso": "2026-12-25",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
       "geo": {
         "lat": 20.0,
         "lng": 0.0,
