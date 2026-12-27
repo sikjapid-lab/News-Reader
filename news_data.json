@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-27 18:05:25",
-  "total_count": 56543,
+  "last_update": "2026-12-27 22:09:55",
+  "total_count": 56591,
   "articles": [
     {
       "id": "ad6bf3666611ff110c52932e0c322f8a",
@@ -568184,6 +568184,594 @@
       }
     },
     {
+      "id": "b240dde2430d0af187e17e0ad45b9794",
+      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "title_fa": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "title_en": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "summary": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+      "summary_fa": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+      "summary_en": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+      "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 22:17:24 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "85a0505c6b83ea2a99863918a9fcb5f5",
+      "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "title_fa": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "title_en": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "summary": "Academic Radomir Saičić was seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "summary_fa": "Academic Radomir Saičić was seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "summary_en": "Academic Radomir Saičić was seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "link": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 22:02:54 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "655f5d8a3400ba04514a2b87d26e23c4",
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "title_fa": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "title_en": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "summary": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+      "summary_fa": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+      "summary_en": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 21:38:54 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "aee2de52e1ca3da5e5a96d27a5a5fba4",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "title_fa": "Serbia's student-led movement declares victory in presidential election",
+      "title_en": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "summary_fa": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "summary_en": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Sun, 27 Dec 2026 21:08:48 GMT",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8eece39e8387b4bdfd7988a381c2d301",
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "title_fa": "Serbia’s student-backed Saicic projected to win presidential election",
+      "title_en": "Serbia’s student-backed Saicic projected to win presidential election",
+      "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+      "summary_fa": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+      "summary_en": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 20:50:19 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "026a522b127b93cbd1f7681c8370793b",
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "title_fa": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "title_en": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "summary_fa": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "summary_en": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 20:45:19 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "53269fa874f8fcbe48b0cf5bb154e4eb",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "title_fa": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "title_en": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "summary_fa": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "summary_en": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 20:37:26 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "267bcf628fd62df375ba387806f9c47a",
+      "title": "A Quest to Undo Extinction",
+      "title_fa": "A Quest to Undo Extinction",
+      "title_en": "A Quest to Undo Extinction",
+      "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "summary_fa": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "summary_en": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+      "source": "NY Times",
+      "published_at": "Sun, 27 Dec 2026 20:31:08 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "26bfb4f0a898445e3582a574a3f184dd",
+      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+      "title_fa": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+      "title_en": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+      "summary": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could launch a military operation.",
+      "summary_fa": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could launch a military operation.",
+      "summary_en": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could launch a military operation.",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
+      "source": "Washington Post",
+      "published_at": "Sun, 27 Dec 2026 20:30:00 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "1d29d223ec254e56f3bf1007056aa317",
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
+      "title_fa": "US builds up military presence near Cuba as speculation of strike mounts",
+      "title_en": "US builds up military presence near Cuba as speculation of strike mounts",
+      "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "summary_fa": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "summary_en": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 27 Dec 2026 20:13:52 GMT",
+      "date_iso": "2026-12-27",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F23a90dba-5878-4aef-b7ed-da316823d343.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "41077cb430d6635e20bb053030cb27ba",
+      "title": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
+      "title_fa": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
+      "title_en": "WWII explosives found in Toruń, Poland; nearly one tonne discovered, residents evacuated",
+      "summary": "Second World War shells and explosives weighing up to one tonne were discovered in three garages in Toruń, a city in northern Poland, prompting the evacuation of more than 50 residents. The discovery is linked to the death of a 49-year-old man in an explosion.",
+      "summary_fa": "Second World War shells and explosives weighing up to one tonne were discovered in three garages in Toruń, a city in northern Poland, prompting the evacuation of more than 50 residents. The discovery is linked to the death of a 49-year-old man in an explosion.",
+      "summary_en": "Second World War shells and explosives weighing up to one tonne were discovered in three garages in Toruń, a city in northern Poland, prompting the evacuation of more than 50 residents. The discovery is linked to the death of a 49-year-old man in an explosion.",
+      "link": "https://www.euronews.com/2026/12/27/wwii-explosives-found-in-torun-poland-nearly-one-tonne-discovered-residents-evacuated",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 20:02:46 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8a30278d3b5e17484df2e45508d1f512",
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "title_fa": "Can Iraq’s PM bring armed factions under government control?",
+      "title_en": "Can Iraq’s PM bring armed factions under government control?",
+      "summary": "He has pledged to end their activities within six months.",
+      "summary_fa": "He has pledged to end their activities within six months.",
+      "summary_en": "He has pledged to end their activities within six months.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 19:53:49 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "d94ec0cb7fe9e8cc4a992d3703a308b1",
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "title_fa": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "title_en": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+      "summary_fa": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+      "summary_en": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+      "link": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "source": "NY Times",
+      "published_at": "Sun, 27 Dec 2026 19:34:21 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-sudan-ethiopia-0-kqfp/27int-sudan-ethiopia-0-kqfp-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "9712ca4e9fe48291ce641552bdb42603",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "title_fa": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "title_en": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "summary_fa": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "summary_en": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 19:27:35 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "8accfac14880d50f871455cc6dcd696a",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "title_fa": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "title_en": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+      "summary_fa": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+      "summary_en": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 19:20:39 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "016ee7ce42c9d21eab261a99fd2e8a1f",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "title_fa": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "title_en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "summary_fa": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "summary_en": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published_at": "Sun, 27 Dec 2026 19:07:14 GMT",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "5e40908605a3ef3985b96c628fb2aef5",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "title_fa": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "title_en": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "summary_fa": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "summary_en": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 19:04:23 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "078792b9adf2c6726451a9c0a4e1c249",
+      "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+      "title_fa": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+      "title_en": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+      "summary": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
+      "summary_fa": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
+      "summary_en": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
+      "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 19:01:49 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "name": "بریتانیا"
+      }
+    },
+    {
+      "id": "69cdac20563ecbd01ae7f3ded8b2c11b",
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "title_fa": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "title_en": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "summary_fa": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "summary_en": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 27 Dec 2026 19:00:00 GMT",
+      "date_iso": "2026-12-27",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa33ec82c-e1d6-49ed-a9d5-a793999b43f3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "292f9e3a9727d192f961c7b113828685",
+      "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+      "title_fa": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+      "title_en": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+      "summary": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to vandalism and clashes with police and civilians.",
+      "summary_fa": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to vandalism and clashes with police and civilians.",
+      "summary_en": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to vandalism and clashes with police and civilians.",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+      "source": "Washington Post",
+      "published_at": "Sun, 27 Dec 2026 19:00:00 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
+      }
+    },
+    {
+      "id": "2f9b607a2c643683a165ea0c3fe5f591",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "title_fa": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "title_en": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "summary_fa": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "summary_en": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:46:51 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "79d3c4fe0740f44f859fe71e59673a04",
+      "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+      "title_fa": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+      "title_en": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+      "summary": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
+      "summary_fa": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
+      "summary_en": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
+      "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 18:22:03 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "b7311f93bad53a06610be93e3f4c1f98",
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "title_fa": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "title_en": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+      "summary_fa": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+      "summary_en": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "source": "NY Times",
+      "published_at": "Sun, 27 Dec 2026 18:07:13 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "بین‌المللی",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "952908e1346e77124bc01be13b6d130d",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "title_fa": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "title_en": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "summary_fa": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "summary_en": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:04:36 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "87a09ccd4e8ad40829f91e376f9ee47d",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "title_fa": "Ebola cases soar to 14,000 in DR Congo",
+      "title_en": "Ebola cases soar to 14,000 in DR Congo",
+      "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "summary_fa": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "summary_en": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 18:01:45 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "cba7abdae8689ec588b7a3d82859d6d7",
+      "title": "Latest news bulletin | December 27th, 2026 – Evening",
+      "title_fa": "Latest news bulletin | December 27th, 2026 – Evening",
+      "title_en": "Latest news bulletin | December 27th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_fa": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_en": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 18:00:26 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
+      "id": "812d13a6ce0658dfb21f043530dc4929",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "title_fa": "Helicopter crash in Nepal kills all four on board",
+      "title_en": "Helicopter crash in Nepal kills all four on board",
+      "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "summary_fa": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "summary_en": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 17:59:10 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "03549ffeea0dafe7a71174efa49c1961",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "title_fa": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "title_en": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "summary_fa": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "summary_en": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 17:54:48 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 35.6892,
+        "lng": 51.389,
+        "name": "ایران"
+      }
+    },
+    {
       "id": "fd037f2c155af93ab98cd6bf39fb04c3",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "title_fa": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -568272,6 +568860,27 @@
       "title": "AI debt insurance surges to record level",
       "title_fa": "AI debt insurance surges to record level",
       "title_en": "AI debt insurance surges to record level",
+      "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "summary_fa": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "summary_en": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "Sun, 27 Dec 2026 17:00:00 GMT",
+      "date_iso": "2026-12-27",
+      "category": "اقتصاد و بازار",
+      "region": "اروپا",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F369fbde0-ea6e-4131-8f8c-479a4f8c865f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "657216993717a294c0ef8152ada610f3",
+      "title": "AI debt insurance cost surges to record level",
+      "title_fa": "AI debt insurance cost surges to record level",
+      "title_en": "AI debt insurance cost surges to record level",
       "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
       "summary_fa": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
       "summary_en": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
@@ -568415,6 +569024,48 @@
       }
     },
     {
+      "id": "2782f6453fa4e87a5cbea6d08cb20c63",
+      "title": "Russian attacks kill at least 13 across Ukraine",
+      "title_fa": "Russian attacks kill at least 13 across Ukraine",
+      "title_en": "Russian attacks kill at least 13 across Ukraine",
+      "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "summary_fa": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "summary_en": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published_at": "Sun, 27 Dec 2026 16:30:35 +0000",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "f6dd9feb0a9502dba3fc9d97bd1c1ee4",
+      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "title_fa": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "title_en": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "summary": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+      "summary_fa": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+      "summary_en": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+      "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 16:26:28 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
       "id": "81edfdd1efdfb62a38724220852e0193",
       "title": "Hezbollah holds funeral for commander killed in Israeli strike",
       "title_fa": "Hezbollah holds funeral for commander killed in Israeli strike",
@@ -568436,6 +569087,27 @@
       }
     },
     {
+      "id": "880ada797175ec81ba4b21648bdef11a",
+      "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+      "title_fa": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+      "title_en": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+      "summary": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+      "summary_fa": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+      "summary_en": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+      "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 16:10:04 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "واشنگتن"
+      }
+    },
+    {
       "id": "de63e66ad25ee1ed14b7ab275bbc5294",
       "title": "Historic Paris BHV department store closes after 170 years",
       "title_fa": "Historic Paris BHV department store closes after 170 years",
@@ -568454,6 +569126,27 @@
         "lat": 48.8566,
         "lng": 2.3522,
         "name": "پاریس"
+      }
+    },
+    {
+      "id": "c1101d7211947f08094064fbe961fb99",
+      "title": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "title_fa": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "title_en": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "summary": "The pair had already undertaken a 6-hour and 20-minute spacewalk on 24 December in an attempt to make the repairs but were unable to finish them.",
+      "summary_fa": "The pair had already undertaken a 6-hour and 20-minute spacewalk on 24 December in an attempt to make the repairs but were unable to finish them.",
+      "summary_en": "The pair had already undertaken a 6-hour and 20-minute spacewalk on 24 December in an attempt to make the repairs but were unable to finish them.",
+      "link": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 16:03:48 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -568499,6 +569192,27 @@
       }
     },
     {
+      "id": "5a43354cbd6ebd69a5eef24af6937a4a",
+      "title": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+      "title_fa": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+      "title_en": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+      "summary": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
+      "summary_fa": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
+      "summary_en": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
+      "link": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 15:58:07 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "fd14f82660f7ff562968c53379d937ab",
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "title_fa": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
@@ -568538,6 +569252,48 @@
         "lat": 31.0461,
         "lng": 34.8516,
         "name": "فلسطین"
+      }
+    },
+    {
+      "id": "c1db4a1f67365e8e922e1a244378550b",
+      "title": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+      "title_fa": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+      "title_en": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+      "summary": "The incident happened as thousands tried to enter the Ngoa-Ekelle military stadium in Yaoundé, where French rapper Tiakola had been due to perform.",
+      "summary_fa": "The incident happened as thousands tried to enter the Ngoa-Ekelle military stadium in Yaoundé, where French rapper Tiakola had been due to perform.",
+      "summary_en": "The incident happened as thousands tried to enter the Ngoa-Ekelle military stadium in Yaoundé, where French rapper Tiakola had been due to perform.",
+      "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 15:36:32 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "name": "آمریکا"
+      }
+    },
+    {
+      "id": "d7b52dd6bcf03cd556828a87954dab82",
+      "title": "Spanish public health authority withdraws CBD vapes in Logroño after five suspected poisonings",
+      "title_fa": "Spanish public health authority withdraws CBD vapes in Logroño after five suspected poisonings",
+      "title_en": "Spanish public health authority withdraws CBD vapes in Logroño after five suspected poisonings",
+      "summary": "The affected batch belongs to the Rollz 10-OH 97% brand. The Spanish Ministry of Health warns that the product may contain undeclared narcotic substances on the label.",
+      "summary_fa": "The affected batch belongs to the Rollz 10-OH 97% brand. The Spanish Ministry of Health warns that the product may contain undeclared narcotic substances on the label.",
+      "summary_en": "The affected batch belongs to the Rollz 10-OH 97% brand. The Spanish Ministry of Health warns that the product may contain undeclared narcotic substances on the label.",
+      "link": "https://www.euronews.com/2026/12/27/public-health-authority-withdraws-cbd-vapes-in-logrono-after-five-suspected-poisonings",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 15:27:04 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -568835,6 +569591,27 @@
       }
     },
     {
+      "id": "6510b4db06e119660d88f935ae0867b1",
+      "title": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
+      "title_fa": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
+      "title_en": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
+      "summary": "It is an old mill in central France, in the Puy-de-Dôme department, seemingly untouched by time. Its paper has served Diderot's Encyclopaedia, printers of the French Constitution, and even Picasso and Dalí.",
+      "summary_fa": "It is an old mill in central France, in the Puy-de-Dôme department, seemingly untouched by time. Its paper has served Diderot's Encyclopaedia, printers of the French Constitution, and even Picasso and Dalí.",
+      "summary_en": "It is an old mill in central France, in the Puy-de-Dôme department, seemingly untouched by time. Its paper has served Diderot's Encyclopaedia, printers of the French Constitution, and even Picasso and Dalí.",
+      "link": "https://www.euronews.com/2026/12/27/from-diderot-to-dali-a-medieval-auvergne-paper-mill-still-handcrafts-its-sheets",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 13:33:17 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "name": "فرانسه"
+      }
+    },
+    {
       "id": "cbdbde7ae4052dbc700a7d63bec9cb45",
       "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
       "title_fa": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
@@ -568898,6 +569675,27 @@
       }
     },
     {
+      "id": "630219391750ebfd0a9e7b82f2449ae1",
+      "title": "Prosecutors release new details after suspected Russian drone crashes in Poland",
+      "title_fa": "Prosecutors release new details after suspected Russian drone crashes in Poland",
+      "title_en": "Prosecutors release new details after suspected Russian drone crashes in Poland",
+      "summary": "\"Traces have been found indicating that an explosive may have detonated,\" the District Prosecutor's Office in Lublin announced on Sunday, adding that laboratory tests would need to be carried out before further comment.",
+      "summary_fa": "\"Traces have been found indicating that an explosive may have detonated,\" the District Prosecutor's Office in Lublin announced on Sunday, adding that laboratory tests would need to be carried out before further comment.",
+      "summary_en": "\"Traces have been found indicating that an explosive may have detonated,\" the District Prosecutor's Office in Lublin announced on Sunday, adding that laboratory tests would need to be carried out before further comment.",
+      "link": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 13:05:06 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
       "id": "a3236714129e5066efb90fe7664e6f42",
       "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
       "title_fa": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
@@ -568932,6 +569730,27 @@
       "date_iso": "2026-12-27",
       "category": "سیاست",
       "region": "خاورمیانه",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "ecd1c02b71f3e9454f5b57b7b84262d9",
+      "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+      "title_fa": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+      "title_en": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+      "summary": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
+      "summary_fa": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
+      "summary_en": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
+      "link": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 12:36:20 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
@@ -569003,6 +569822,27 @@
       }
     },
     {
+      "id": "15c7d41f16a022d7191b9733b678f196",
+      "title": "Latest news bulletin | December 27th, 2026 – Midday",
+      "title_fa": "Latest news bulletin | December 27th, 2026 – Midday",
+      "title_en": "Latest news bulletin | December 27th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_fa": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "summary_en": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "link": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 12:00:15 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 50.8503,
+        "lng": 4.3517,
+        "name": "اروپا"
+      }
+    },
+    {
       "id": "0bf9b0a1ea8f467a6cab17269b1adb9d",
       "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
       "title_fa": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
@@ -569038,6 +569878,27 @@
       "category": "اقتصاد و بازار",
       "region": "اروپا",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5fcd72fc-b2ab-4325-b88c-a7dfe0c63e23.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
+      "id": "545c699903897b41bdd843d62bbf955a",
+      "title": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
+      "title_fa": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
+      "title_en": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
+      "summary": "Academic Radomir Saičić is seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "summary_fa": "Academic Radomir Saičić is seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "summary_en": "Academic Radomir Saičić is seen as the front-runner against former interior minister Ivica Dačić and businessman Bogoljub Karić, while Vučić's Serbian Progressive Party boycotted the vote.",
+      "link": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 11:36:35 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
       "geo": {
         "lat": 20.0,
         "lng": 0.0,
@@ -569273,6 +570134,48 @@
         "lat": 39.9042,
         "lng": 116.4074,
         "name": "چین"
+      }
+    },
+    {
+      "id": "a861246554b04e9916365ad8ff403053",
+      "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+      "title_fa": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+      "title_en": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+      "summary": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits alongside Ukraine and its Western allies.",
+      "summary_fa": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits alongside Ukraine and its Western allies.",
+      "summary_en": "All 57 OSCE states begin a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia, with adoption pending December 31. Created during the Cold War to engage East-West tensions, the OSCE is a global forum where Russia sits alongside Ukraine and its Western allies.",
+      "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 10:49:15 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "e8eb16352590e7497b27a2e4e5da1eac",
+      "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "title_fa": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "title_en": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+      "summary_fa": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+      "summary_en": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+      "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 10:39:34 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
       }
     },
     {
@@ -569528,6 +570431,48 @@
       }
     },
     {
+      "id": "26495b57f5d1d39f8e963694eca9ee36",
+      "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "title_fa": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "title_en": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+      "summary_fa": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+      "summary_en": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+      "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 09:14:37 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 55.7558,
+        "lng": 37.6173,
+        "name": "روسیه"
+      }
+    },
+    {
+      "id": "76bf762b134e00a6f9a6b4de2a598891",
+      "title": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+      "title_fa": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+      "title_en": "Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil",
+      "summary": "Landscapes engulfed in flames, a looming global debt crisis, political intrigue and a centuries-old treasure shrouded in a deadly curse: if the latest interpretations of Nostradamus’ prophecies are anything to go by, 2027 could be a year of dramatic upheaval.",
+      "summary_fa": "Landscapes engulfed in flames, a looming global debt crisis, political intrigue and a centuries-old treasure shrouded in a deadly curse: if the latest interpretations of Nostradamus’ prophecies are anything to go by, 2027 could be a year of dramatic upheaval.",
+      "summary_en": "Landscapes engulfed in flames, a looming global debt crisis, political intrigue and a centuries-old treasure shrouded in a deadly curse: if the latest interpretations of Nostradamus’ prophecies are anything to go by, 2027 could be a year of dramatic upheaval.",
+      "link": "https://www.euronews.com/2026/12/27/nostradamus-prophecies-for-2027-fire-financial-crash-and-political-turmoil",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 09:10:34 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
+      }
+    },
+    {
       "id": "96c10a8dd7d508ac6a4e17ff8e0b100a",
       "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
       "title_fa": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
@@ -569567,6 +570512,27 @@
         "lat": 31.0461,
         "lng": 34.8516,
         "name": "فلسطین"
+      }
+    },
+    {
+      "id": "decfebaa0f49f0171b1119bea8727e12",
+      "title": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+      "title_fa": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+      "title_en": "Fat-freezing \"CoolSculpting\" can cause rare complications that may require surgery",
+      "summary": "Before you freeze your fat: what does the US Food and Drug Administration say about 'CoolSculpting'?",
+      "summary_fa": "Before you freeze your fat: what does the US Food and Drug Administration say about 'CoolSculpting'?",
+      "summary_en": "Before you freeze your fat: what does the US Food and Drug Administration say about 'CoolSculpting'?",
+      "link": "https://www.euronews.com/2026/12/27/fat-freezing-coolsculpting-can-cause-rare-complications-that-may-require-surgery",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 08:57:13 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 20.0,
+        "lng": 0.0,
+        "name": "بین‌المللی"
       }
     },
     {
@@ -569672,6 +570638,48 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "name": "آمریکا"
+      }
+    },
+    {
+      "id": "92bcbb07126b3b8e5214d4759157fbe0",
+      "title": "Lasting memories: Meet the French film fans giving old home movies a new lease of life",
+      "title_fa": "Lasting memories: Meet the French film fans giving old home movies a new lease of life",
+      "title_en": "Lasting memories: Meet the French film fans giving old home movies a new lease of life",
+      "summary": "A group of travelling archivists in France is rescuing forgotten family films by digitising old 8mm reels and video tapes. The recordings offer a glimpse into everyday life across generations, while helping families reconnect with their past.",
+      "summary_fa": "A group of travelling archivists in France is rescuing forgotten family films by digitising old 8mm reels and video tapes. The recordings offer a glimpse into everyday life across generations, while helping families reconnect with their past.",
+      "summary_en": "A group of travelling archivists in France is rescuing forgotten family films by digitising old 8mm reels and video tapes. The recordings offer a glimpse into everyday life across generations, while helping families reconnect with their past.",
+      "link": "https://www.euronews.com/2026/12/27/lasting-memories-meet-the-french-film-fans-giving-old-home-movies-a-new-lease-of-life",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 08:17:56 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 48.8566,
+        "lng": 2.3522,
+        "name": "فرانسه"
+      }
+    },
+    {
+      "id": "e3cfb6fe86449ee0cab89c461b01df76",
+      "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "title_fa": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "title_en": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet.",
+      "summary_fa": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet.",
+      "summary_en": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet.",
+      "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+      "source": "EuroNews",
+      "published_at": "Sun, 27 Dec 2026 08:00:36 +0100",
+      "date_iso": "2026-12-27",
+      "category": "سیاست",
+      "region": "اروپا",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80",
+      "geo": {
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "name": "فلسطین"
       }
     },
     {
